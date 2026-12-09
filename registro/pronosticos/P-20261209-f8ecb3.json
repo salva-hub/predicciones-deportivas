@@ -1316,5 +1316,25 @@
     }
   ],
   "id": "P-20261209-f8ecb3",
-  "creado": "2026-12-09T12:10:24.683446-07:00"
+  "creado": "2026-12-09T12:10:24.683446-07:00",
+  "lectura": {
+    "texto": "Fenerbahce con más plantel; LASK compite en casa: los dos anotan",
+    "patas": [
+      {
+        "mercado": "doble_oportunidad",
+        "seleccion": "X2",
+        "prob": 0.687,
+        "confianza": "baja"
+      },
+      {
+        "mercado": "ambos_anotan",
+        "seleccion": "si",
+        "prob": 0.697,
+        "confianza": "media"
+      }
+    ],
+    "prob_conjunta": 0.4828,
+    "creado": "2026-12-09T12:31:32.524062-07:00",
+    "despues_de_winpot": false
+  }
 }

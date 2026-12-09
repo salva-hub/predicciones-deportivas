@@ -1302,5 +1302,25 @@
     }
   ],
   "id": "P-20261209-24c4c4",
-  "creado": "2026-12-09T12:10:16.581877-07:00"
+  "creado": "2026-12-09T12:10:16.581877-07:00",
+  "lectura": {
+    "texto": "Stuttgart favorito en casa ante un Lille irregular; partido de goles",
+    "patas": [
+      {
+        "mercado": "ganador",
+        "seleccion": "1",
+        "prob": 0.499,
+        "confianza": "alta"
+      },
+      {
+        "mercado": "goles",
+        "seleccion": "mas_2.5",
+        "prob": 0.651,
+        "confianza": "media"
+      }
+    ],
+    "prob_conjunta": 0.3454,
+    "creado": "2026-12-09T12:31:31.067288-07:00",
+    "despues_de_winpot": false
+  }
 }

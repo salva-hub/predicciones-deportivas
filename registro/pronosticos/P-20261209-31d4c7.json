@@ -1303,14 +1303,16 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "6/10",
         "visitante": "4/10"
       },
-      "motivo": "probabilidad 57%: menos de 60%"
+      "motivo": "probabilidad 57%: menos de 60%",
+      "apostar_papel": false,
+      "monto_papel": 0
     },
     {
       "mercado": "ganador",
@@ -1324,14 +1326,20 @@
       "categoria": null,
       "con_valor": true,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": true,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "1/10",
         "visitante": "1/10"
       },
-      "motivo": "probabilidad 25%: menos de 60%"
+      "motivo": "probabilidad 25%: menos de 60%",
+      "apostar_papel": false,
+      "monto_papel": 0,
+      "sistema_viejo": {
+        "categoria": "valor",
+        "monto_papel": 130.0
+      }
     },
     {
       "mercado": "ganador",
@@ -1345,14 +1353,20 @@
       "categoria": null,
       "con_valor": true,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": true,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "3/10",
         "visitante": "5/10"
       },
-      "motivo": "probabilidad 24%: menos de 60%"
+      "motivo": "probabilidad 24%: menos de 60%",
+      "apostar_papel": false,
+      "monto_papel": 0,
+      "sistema_viejo": {
+        "categoria": "valor",
+        "monto_papel": 130.0
+      }
     },
     {
       "mercado": "goles",
@@ -1366,14 +1380,16 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "9/10",
         "visitante": "7/10"
       },
-      "motivo": "Winpot paga más de 4% por debajo del precio justo (-600 contra -449)"
+      "motivo": "Winpot paga más de 4% por debajo del precio justo (-600 contra -449)",
+      "apostar_papel": false,
+      "monto_papel": 0
     },
     {
       "mercado": "goles",
@@ -1387,14 +1403,16 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "7/10",
         "visitante": "4/10"
       },
-      "motivo": "probabilidad 58%: menos de 60%"
+      "motivo": "probabilidad 58%: menos de 60%",
+      "apostar_papel": false,
+      "monto_papel": 0
     },
     {
       "mercado": "goles_equipo",
@@ -1408,14 +1426,16 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "7/10",
         "visitante": "2/10"
       },
-      "motivo": "probabilidad 57%: menos de 60%"
+      "motivo": "probabilidad 57%: menos de 60%",
+      "apostar_papel": false,
+      "monto_papel": 0
     },
     {
       "mercado": "goles_equipo",
@@ -1429,14 +1449,16 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "7/10",
         "visitante": "7/10"
       },
-      "motivo": "Winpot paga más de 4% por debajo del precio justo (-260 contra -210)"
+      "motivo": "Winpot paga más de 4% por debajo del precio justo (-260 contra -210)",
+      "apostar_papel": false,
+      "monto_papel": 0
     },
     {
       "mercado": "corners",
@@ -1450,14 +1472,16 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "9/10",
         "visitante": "4/10"
       },
-      "motivo": "Winpot paga más de 4% por debajo del precio justo (-500 contra -286)"
+      "motivo": "Winpot paga más de 4% por debajo del precio justo (-500 contra -286)",
+      "apostar_papel": false,
+      "monto_papel": 0
     },
     {
       "mercado": "corners",
@@ -1471,14 +1495,16 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
       "ultimos10": {
         "local": "9/10",
         "visitante": "4/10"
       },
-      "motivo": "Winpot paga más de 4% por debajo del precio justo (-260 contra -176)"
+      "motivo": "Winpot paga más de 4% por debajo del precio justo (-260 contra -176)",
+      "apostar_papel": false,
+      "monto_papel": 0
     },
     {
       "mercado": "tarjetas",
@@ -1499,8 +1525,13 @@
         "local": "3/10",
         "visitante": "7/10"
       },
-      "monto_si_se_aprueba": 900.0,
-      "motivo": "categoría pendiente de aprobación tras la prueba en papel"
+      "apostar_papel": true,
+      "monto_papel": 300.0,
+      "motivo": "prueba en papel",
+      "sistema_viejo": {
+        "categoria": "valor",
+        "monto_papel": 130.0
+      }
     },
     {
       "mercado": "tarjetas_1x2",
@@ -1514,10 +1545,16 @@
       "categoria": null,
       "con_valor": true,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": true,
       "sirve_para_combinada": false,
-      "motivo": "probabilidad 36%: menos de 60%"
+      "motivo": "probabilidad 36%: menos de 60%",
+      "apostar_papel": false,
+      "monto_papel": 0,
+      "sistema_viejo": {
+        "categoria": "valor",
+        "monto_papel": 130.0
+      }
     },
     {
       "mercado": "tarjetas_1x2",
@@ -1531,10 +1568,12 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
-      "motivo": "probabilidad 23%: menos de 60%"
+      "motivo": "probabilidad 23%: menos de 60%",
+      "apostar_papel": false,
+      "monto_papel": 0
     },
     {
       "mercado": "tarjetas_1x2",
@@ -1548,10 +1587,12 @@
       "categoria": null,
       "con_valor": false,
       "apostar": false,
-      "monto_sencilla": 0.0,
+      "monto_sencilla": 0,
       "sirve_para_parlay": false,
       "sirve_para_combinada": false,
-      "motivo": "probabilidad 42%: menos de 60%"
+      "motivo": "probabilidad 42%: menos de 60%",
+      "apostar_papel": false,
+      "monto_papel": 0
     }
   ],
   "cuotas_winpot": {
@@ -1568,5 +1609,116 @@
     "tarjetas_1x2:1": "+375",
     "tarjetas_1x2:X": "+260",
     "tarjetas_1x2:2": "-180"
-  }
+  },
+  "lectura": {
+    "texto": "Liverpool rota mucho pero sigue favorito en Anfield; Porto aguanta poco atrás",
+    "patas": [
+      {
+        "mercado": "ganador",
+        "seleccion": "1",
+        "prob": 0.567,
+        "confianza": "alta"
+      },
+      {
+        "mercado": "goles",
+        "seleccion": "mas_1.5",
+        "prob": 0.818,
+        "confianza": "alta"
+      }
+    ],
+    "prob_conjunta": 0.4622,
+    "creado": "2026-12-09T12:31:27.997194-07:00",
+    "despues_de_winpot": true
+  },
+  "apuestas_papel": [
+    {
+      "mercado": "ganador",
+      "seleccion": "X",
+      "con_valor": true,
+      "cuota": 4.33,
+      "cuota_americana": "+333",
+      "ve": 0.0652,
+      "prob": 0.246,
+      "confianza": "alta",
+      "evaluado": "2026-12-09T12:31:43.380028-07:00",
+      "estado": "pendiente",
+      "categoria": "valor",
+      "recortada": false,
+      "monto": 130.0
+    },
+    {
+      "mercado": "ganador",
+      "seleccion": "2",
+      "con_valor": true,
+      "cuota": 4.75,
+      "cuota_americana": "+375",
+      "ve": 0.1352,
+      "prob": 0.239,
+      "confianza": "alta",
+      "evaluado": "2026-12-09T12:31:43.380044-07:00",
+      "estado": "pendiente",
+      "categoria": "valor",
+      "recortada": false,
+      "monto": 130.0
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_3.5",
+      "con_valor": true,
+      "cuota": 1.8475,
+      "cuota_americana": "-118",
+      "ve": 0.1787,
+      "prob": 0.638,
+      "confianza": "alta",
+      "evaluado": "2026-12-09T12:31:43.379815-07:00",
+      "estado": "pendiente",
+      "categoria": "sencilla_prob",
+      "recortada": false,
+      "monto": 300.0
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_3.5",
+      "con_valor": true,
+      "cuota": 1.8475,
+      "cuota_americana": "-118",
+      "ve": 0.1787,
+      "prob": 0.638,
+      "confianza": "alta",
+      "evaluado": "2026-12-09T12:31:43.379815-07:00",
+      "estado": "pendiente",
+      "categoria": "valor",
+      "recortada": false,
+      "monto": 130.0
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "1",
+      "con_valor": true,
+      "cuota": 4.75,
+      "cuota_americana": "+375",
+      "ve": 0.691,
+      "prob": 0.356,
+      "confianza": "alta",
+      "evaluado": "2026-12-09T12:31:43.380011-07:00",
+      "estado": "pendiente",
+      "categoria": "valor",
+      "recortada": false,
+      "monto": 130.0
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "1",
+      "categoria": "pick_modelo",
+      "con_valor": true,
+      "cuota": 4.75,
+      "cuota_americana": "+375",
+      "monto": 300.0,
+      "ve": 0.691,
+      "prob": 0.356,
+      "confianza": "alta",
+      "evaluado": "2026-12-09T12:31:43.380104-07:00",
+      "estado": "pendiente"
+    }
+  ]
 }
