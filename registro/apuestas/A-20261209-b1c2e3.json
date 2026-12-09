@@ -1,0 +1,69 @@
+{
+  "tipo": "parlay",
+  "patas": [
+    {
+      "pronostico": "P-20261209-cfb82c",
+      "partido": "Arsenal vs Real Madrid",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915367",
+      "mercado": "ambos_anotan",
+      "seleccion": "si",
+      "cuota": 1.5157,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-cfb82c",
+      "partido": "Arsenal vs Real Madrid",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915367",
+      "mercado": "goles",
+      "seleccion": "mas_2.5",
+      "cuota": 1.5157,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-cfb82c",
+      "partido": "Arsenal vs Real Madrid",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915367",
+      "mercado": "tiros_jugador",
+      "seleccion": "Arda Güler:mas_0.5",
+      "cuota": 1.5157,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-cfb82c",
+      "partido": "Arsenal vs Real Madrid",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915367",
+      "mercado": "tiros_jugador",
+      "seleccion": "Viktor Gyökeres:mas_0.5",
+      "cuota": 1.5157,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-cfb82c",
+      "partido": "Arsenal vs Real Madrid",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915367",
+      "mercado": "corners",
+      "seleccion": "mas_8.5",
+      "cuota": 1.5157,
+      "estado": "pendiente"
+    }
+  ],
+  "cuota": 7.9996,
+  "cuota_americana": "+700",
+  "monto": 300.0,
+  "casa": "Winpot",
+  "categoria": "eleccion_salva",
+  "id": "A-20261209-b1c2e3",
+  "creado": "2026-12-09T12:45:01.163666-07:00",
+  "estado": "pendiente",
+  "nota": "Crea tu apuesta REAL de Salva (Winpot ID 5760603244, 9-dic 12:36 Sonora) Arsenal-Madrid +700, 300 MXN: ambos sí, más 2.5, Güler y Gyökeres remates a puerta más 0.5 (incl. suplente), córners más 8.5 y Real Madrid más de 1.5 fueras de juego. La pata de fueras de juego NO está en el sistema: si las demás ganan, revisar fueras de juego del Madrid a mano antes de darla por ganada (liquidar). Cuotas por pata escaladas."
+}

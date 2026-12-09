@@ -1,0 +1,91 @@
+{
+  "tipo": "parlay",
+  "patas": [
+    {
+      "pronostico": "P-20261209-057a69",
+      "partido": "Borussia Dortmund vs Internazionale",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915368",
+      "mercado": "ambos_anotan",
+      "seleccion": "si",
+      "cuota": 1.3603,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-057a69",
+      "partido": "Borussia Dortmund vs Internazionale",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915368",
+      "mercado": "corners",
+      "seleccion": "mas_7.5",
+      "cuota": 1.3603,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-24c4c4",
+      "partido": "VfB Stuttgart vs Lille",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915365",
+      "mercado": "ambos_anotan",
+      "seleccion": "si",
+      "cuota": 1.3769,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-24c4c4",
+      "partido": "VfB Stuttgart vs Lille",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915365",
+      "mercado": "corners",
+      "seleccion": "mas_7.5",
+      "cuota": 1.3769,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-20443c",
+      "partido": "PSV Eindhoven vs Atlético Madrid",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915366",
+      "mercado": "ganador",
+      "seleccion": "2",
+      "cuota": 1.4156,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-20443c",
+      "partido": "PSV Eindhoven vs Atlético Madrid",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915366",
+      "mercado": "tiros_jugador",
+      "seleccion": "Álex Baena:mas_0.5",
+      "cuota": 1.4156,
+      "estado": "pendiente"
+    },
+    {
+      "pronostico": "P-20261209-20443c",
+      "partido": "PSV Eindhoven vs Atlético Madrid",
+      "liga": "champions",
+      "deporte": "futbol",
+      "espn_id": "401915366",
+      "mercado": "corners",
+      "seleccion": "mas_7.5",
+      "cuota": 1.4156,
+      "estado": "pendiente"
+    }
+  ],
+  "cuota": 9.9517,
+  "cuota_americana": "+895",
+  "monto": 300.0,
+  "casa": "Winpot",
+  "categoria": "eleccion_salva",
+  "id": "A-20261209-e007c5",
+  "creado": "2026-12-09T12:45:00.070749-07:00",
+  "estado": "pendiente",
+  "nota": "Parlay REAL de Salva (Winpot, 9-dic ~12:35 Sonora): BB Dortmund-Inter ambos sí + córners más 7.5 (−118), BB Stuttgart-Lille ambos sí + córners más 7.5 (−112), BB PSV-Atlético gana Atlético (PA) + Baena remates a puerta más 0.5 incl. suplente + córners más 7.5 (+183); total +895, 300 MXN (ganancia total 2,987.82). Cuotas por pata escaladas. Baena es \"incl. suplente\" (cuenta madera y al sustituto): revisar a mano si queda en duda."
+}
