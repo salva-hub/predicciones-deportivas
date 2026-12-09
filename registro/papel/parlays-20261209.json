@@ -17,7 +17,7 @@
           "cuota": 1.847457627118644,
           "prob": 0.638,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "ganada"
         },
         {
           "pronostico": "P-20261209-cfb82c",
@@ -28,7 +28,7 @@
           "cuota": 1.2,
           "prob": 0.81,
           "confianza": "media",
-          "estado": "pendiente"
+          "estado": "ganada"
         },
         {
           "pronostico": "P-20261209-057a69",
@@ -39,7 +39,7 @@
           "cuota": 1.5555555555555556,
           "prob": 0.728,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "ganada"
         }
       ],
       "cuota": 3.4486,
@@ -48,7 +48,9 @@
       "monto": 150.0,
       "recortada": false,
       "creado": "2026-12-09T12:31:54.347778-07:00",
-      "estado": "pendiente"
+      "estado": "ganada",
+      "ganancia": 367.29,
+      "liquidada": "2026-12-09T15:30:28.404463-07:00"
     },
     {
       "clave": "P-20261209-20443c:tarjetas_1x2:2|P-20261209-31d4c7:tarjetas_1x2:1",
@@ -64,7 +66,7 @@
           "cuota": 2.5,
           "prob": 0.49,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "perdida"
         },
         {
           "pronostico": "P-20261209-31d4c7",
@@ -75,7 +77,7 @@
           "cuota": 4.75,
           "prob": 0.356,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "perdida"
         }
       ],
       "cuota": 11.875,
@@ -84,7 +86,9 @@
       "monto": 80.0,
       "recortada": false,
       "creado": "2026-12-09T12:31:54.347827-07:00",
-      "estado": "pendiente"
+      "estado": "perdida",
+      "ganancia": -80.0,
+      "liquidada": "2026-12-09T15:30:28.404483-07:00"
     },
     {
       "clave": "P-20261209-20443c:ganador:1|P-20261209-31d4c7:tarjetas:mas_3.5",
@@ -100,7 +104,7 @@
           "cuota": 4.0,
           "prob": 0.279,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "perdida"
         },
         {
           "pronostico": "P-20261209-31d4c7",
@@ -111,7 +115,7 @@
           "cuota": 1.847457627118644,
           "prob": 0.638,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "ganada"
         }
       ],
       "cuota": 7.3898,
@@ -120,7 +124,9 @@
       "monto": 80.0,
       "recortada": false,
       "creado": "2026-12-09T12:31:54.347844-07:00",
-      "estado": "pendiente"
+      "estado": "perdida",
+      "ganancia": -80.0,
+      "liquidada": "2026-12-09T15:30:28.404494-07:00"
     },
     {
       "clave": "P-20261209-057a69:tarjetas:menos_4.5|P-20261209-31d4c7:ganador:2",
@@ -136,7 +142,7 @@
           "cuota": 4.75,
           "prob": 0.239,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "ganada"
         },
         {
           "pronostico": "P-20261209-057a69",
@@ -147,7 +153,7 @@
           "cuota": 1.5555555555555556,
           "prob": 0.728,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "ganada"
         }
       ],
       "cuota": 7.3889,
@@ -156,7 +162,9 @@
       "monto": 80.0,
       "recortada": false,
       "creado": "2026-12-09T12:31:54.347859-07:00",
-      "estado": "pendiente"
+      "estado": "ganada",
+      "ganancia": 511.11,
+      "liquidada": "2026-12-09T15:30:28.404505-07:00"
     },
     {
       "clave": "P-20261209-057a69:ganador:2|P-20261209-31d4c7:ganador:X",
@@ -172,7 +180,7 @@
           "cuota": 4.33,
           "prob": 0.246,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "perdida"
         },
         {
           "pronostico": "P-20261209-057a69",
@@ -183,7 +191,7 @@
           "cuota": 2.37,
           "prob": 0.457,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "perdida"
         }
       ],
       "cuota": 10.2621,
@@ -192,7 +200,9 @@
       "monto": 80.0,
       "recortada": false,
       "creado": "2026-12-09T12:31:54.347871-07:00",
-      "estado": "pendiente"
+      "estado": "perdida",
+      "ganancia": -80.0,
+      "liquidada": "2026-12-09T15:30:28.404510-07:00"
     },
     {
       "clave": "lectura|P-20261209-057a69:doble_oportunidad:X2|P-20261209-20443c:ganador:2|P-20261209-31d4c7:ganador:1",
@@ -210,7 +220,7 @@
           "cuota": 1.6452,
           "prob": 0.567,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "perdida"
         },
         {
           "pronostico": "P-20261209-20443c",
@@ -223,7 +233,7 @@
           "cuota": 1.813,
           "prob": 0.543,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "perdida"
         },
         {
           "pronostico": "P-20261209-057a69",
@@ -236,7 +246,7 @@
           "cuota": 1.4274,
           "prob": 0.677,
           "confianza": "alta",
-          "estado": "pendiente"
+          "estado": "perdida"
         }
       ],
       "cuota": 4.2576,
@@ -252,7 +262,9 @@
         "P-20261209-057a69": "Inter algo mejor; Dortmund en casa empuja: partido abierto"
       },
       "creado": "2026-12-09T12:31:59.775650-07:00",
-      "estado": "pendiente"
+      "estado": "perdida",
+      "ganancia": -470.0,
+      "liquidada": "2026-12-09T15:30:28.404518-07:00"
     }
   ]
 }

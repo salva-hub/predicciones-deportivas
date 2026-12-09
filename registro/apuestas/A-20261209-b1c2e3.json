@@ -10,7 +10,7 @@
       "mercado": "ambos_anotan",
       "seleccion": "si",
       "cuota": 1.5157,
-      "estado": "pendiente"
+      "estado": "ganada"
     },
     {
       "pronostico": "P-20261209-cfb82c",
@@ -21,7 +21,7 @@
       "mercado": "goles",
       "seleccion": "mas_2.5",
       "cuota": 1.5157,
-      "estado": "pendiente"
+      "estado": "ganada"
     },
     {
       "pronostico": "P-20261209-cfb82c",
@@ -32,7 +32,7 @@
       "mercado": "tiros_jugador",
       "seleccion": "Arda Güler:mas_0.5",
       "cuota": 1.5157,
-      "estado": "pendiente"
+      "estado": "perdida"
     },
     {
       "pronostico": "P-20261209-cfb82c",
@@ -43,7 +43,7 @@
       "mercado": "tiros_jugador",
       "seleccion": "Viktor Gyökeres:mas_0.5",
       "cuota": 1.5157,
-      "estado": "pendiente"
+      "estado": "ganada"
     },
     {
       "pronostico": "P-20261209-cfb82c",
@@ -54,7 +54,7 @@
       "mercado": "corners",
       "seleccion": "mas_8.5",
       "cuota": 1.5157,
-      "estado": "pendiente"
+      "estado": "ganada"
     }
   ],
   "cuota": 7.9996,
@@ -64,6 +64,8 @@
   "categoria": "eleccion_salva",
   "id": "A-20261209-b1c2e3",
   "creado": "2026-12-09T12:45:01.163666-07:00",
-  "estado": "pendiente",
-  "nota": "Crea tu apuesta REAL de Salva (Winpot ID 5760603244, 9-dic 12:36 Sonora) Arsenal-Madrid +700, 300 MXN: ambos sí, más 2.5, Güler y Gyökeres remates a puerta más 0.5 (incl. suplente), córners más 8.5 y Real Madrid más de 1.5 fueras de juego. La pata de fueras de juego NO está en el sistema: si las demás ganan, revisar fueras de juego del Madrid a mano antes de darla por ganada (liquidar). Cuotas por pata escaladas."
+  "estado": "perdida",
+  "nota": "Crea tu apuesta REAL de Salva (Winpot ID 5760603244, 9-dic 12:36 Sonora) Arsenal-Madrid +700, 300 MXN: ambos sí, más 2.5, Güler y Gyökeres remates a puerta más 0.5 (incl. suplente), córners más 8.5 y Real Madrid más de 1.5 fueras de juego. La pata de fueras de juego NO está en el sistema: si las demás ganan, revisar fueras de juego del Madrid a mano antes de darla por ganada (liquidar). Cuotas por pata escaladas.",
+  "ganancia": -300.0,
+  "liquidada": "2026-12-09T15:30:28.402987-07:00"
 }

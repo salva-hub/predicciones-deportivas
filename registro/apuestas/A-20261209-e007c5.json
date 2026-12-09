@@ -10,7 +10,7 @@
       "mercado": "ambos_anotan",
       "seleccion": "si",
       "cuota": 1.3603,
-      "estado": "pendiente"
+      "estado": "ganada"
     },
     {
       "pronostico": "P-20261209-057a69",
@@ -21,7 +21,7 @@
       "mercado": "corners",
       "seleccion": "mas_7.5",
       "cuota": 1.3603,
-      "estado": "pendiente"
+      "estado": "ganada"
     },
     {
       "pronostico": "P-20261209-24c4c4",
@@ -32,7 +32,7 @@
       "mercado": "ambos_anotan",
       "seleccion": "si",
       "cuota": 1.3769,
-      "estado": "pendiente"
+      "estado": "perdida"
     },
     {
       "pronostico": "P-20261209-24c4c4",
@@ -43,7 +43,7 @@
       "mercado": "corners",
       "seleccion": "mas_7.5",
       "cuota": 1.3769,
-      "estado": "pendiente"
+      "estado": "ganada"
     },
     {
       "pronostico": "P-20261209-20443c",
@@ -54,7 +54,7 @@
       "mercado": "ganador",
       "seleccion": "2",
       "cuota": 1.4156,
-      "estado": "pendiente"
+      "estado": "perdida"
     },
     {
       "pronostico": "P-20261209-20443c",
@@ -65,7 +65,7 @@
       "mercado": "tiros_jugador",
       "seleccion": "Álex Baena:mas_0.5",
       "cuota": 1.4156,
-      "estado": "pendiente"
+      "estado": "perdida"
     },
     {
       "pronostico": "P-20261209-20443c",
@@ -76,7 +76,7 @@
       "mercado": "corners",
       "seleccion": "mas_7.5",
       "cuota": 1.4156,
-      "estado": "pendiente"
+      "estado": "perdida"
     }
   ],
   "cuota": 9.9517,
@@ -86,6 +86,8 @@
   "categoria": "eleccion_salva",
   "id": "A-20261209-e007c5",
   "creado": "2026-12-09T12:45:00.070749-07:00",
-  "estado": "pendiente",
-  "nota": "Parlay REAL de Salva (Winpot, 9-dic ~12:35 Sonora): BB Dortmund-Inter ambos sí + córners más 7.5 (−118), BB Stuttgart-Lille ambos sí + córners más 7.5 (−112), BB PSV-Atlético gana Atlético (PA) + Baena remates a puerta más 0.5 incl. suplente + córners más 7.5 (+183); total +895, 300 MXN (ganancia total 2,987.82). Cuotas por pata escaladas. Baena es \"incl. suplente\" (cuenta madera y al sustituto): revisar a mano si queda en duda."
+  "estado": "perdida",
+  "nota": "Parlay REAL de Salva (Winpot, 9-dic ~12:35 Sonora): BB Dortmund-Inter ambos sí + córners más 7.5 (−118), BB Stuttgart-Lille ambos sí + córners más 7.5 (−112), BB PSV-Atlético gana Atlético (PA) + Baena remates a puerta más 0.5 incl. suplente + córners más 7.5 (+183); total +895, 300 MXN (ganancia total 2,987.82). Cuotas por pata escaladas. Baena es \"incl. suplente\" (cuenta madera y al sustituto): revisar a mano si queda en duda.",
+  "ganancia": -300.0,
+  "liquidada": "2026-12-09T15:30:28.402676-07:00"
 }
