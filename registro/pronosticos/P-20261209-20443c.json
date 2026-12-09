@@ -1,0 +1,1299 @@
+{
+  "deporte": "futbol",
+  "liga": "champions",
+  "partido": "PSV Eindhoven vs Atlético Madrid",
+  "local": "PSV Eindhoven",
+  "visitante": "Atlético Madrid",
+  "espn_id": "401915366",
+  "inicio_utc": "2026-12-09T20:00:00+00:00",
+  "inicio_sonora": "2026-12-09 13:00",
+  "estadio": "Philips Stadion",
+  "techado": false,
+  "neutral": false,
+  "pago_anticipado": true,
+  "clima": {
+    "temperatura_c": 8.7,
+    "lluvia_mm_h": 0.0,
+    "viento_kmh": 11.15,
+    "altitud_m": 23.0
+  },
+  "arbitro": "Halil Meler",
+  "factor_arbitro": 1.083,
+  "pinnacle": {
+    "1": 4.0,
+    "X": 3.85,
+    "2": 1.925925925925926,
+    "mas_2.5": 1.4694835680751175,
+    "menos_2.5": 2.79
+  },
+  "goles_esperados": [
+    1.38,
+    2.04
+  ],
+  "modelo_1x2": {
+    "1": 0.284,
+    "X": 0.231,
+    "2": 0.541
+  },
+  "marcadores_probables": [
+    [
+      "1-1",
+      0.11012625294604099
+    ],
+    [
+      "1-2",
+      0.09393209355295
+    ],
+    [
+      "0-2",
+      0.06806128197918801
+    ]
+  ],
+  "notas": [
+    "Base: Pinnacle sin margen (modelo solo como referencia)",
+    "Goles esperados del modelo solo: 1.22 – 1.83",
+    "Pago anticipado de Winpot: el ganador local/visitante incluye la probabilidad de ir 2 goles arriba y no ganar (local +3.8%, visitante +3.3%)",
+    "Córners esperados: 10.1",
+    "Tarjetas esperadas: 4.4 (factor árbitro x1.08)",
+    "Clima ya incluido en el precio de Pinnacle: no se ajusta",
+    "Tiros a puerta de jugador de PSV Eindhoven: 13 partidos (temporada actual y anterior)",
+    "Tiros a puerta de jugador de Atlético Madrid: 50 partidos (temporada actual y anterior)",
+    "Tiros a puerta de jugador: alineación oficial de ESPN; modelo Poisson con tasa por 90, minutos y rival; confianza siempre baja; solo con valor de 10% o más"
+  ],
+  "confianza": "alta",
+  "selecciones": [
+    {
+      "mercado": "ganador",
+      "seleccion": "1",
+      "prob": 0.279,
+      "cuota_justa": "+259",
+      "cuota_minima": "+270",
+      "confianza": "alta",
+      "prob_sin_pago_anticipado": 0.24,
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "ganador",
+      "seleccion": "X",
+      "prob": 0.25,
+      "cuota_justa": "+300",
+      "cuota_minima": "+313",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "ganador",
+      "seleccion": "2",
+      "prob": 0.543,
+      "cuota_justa": "-119",
+      "cuota_minima": "-111",
+      "confianza": "alta",
+      "prob_sin_pago_anticipado": 0.51,
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "doble_oportunidad",
+      "seleccion": "1X",
+      "prob": 0.49,
+      "cuota_justa": "+104",
+      "cuota_minima": "+111",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "doble_oportunidad",
+      "seleccion": "12",
+      "prob": 0.75,
+      "cuota_justa": "-300",
+      "cuota_minima": "-267",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "doble_oportunidad",
+      "seleccion": "X2",
+      "prob": 0.76,
+      "cuota_justa": "-316",
+      "cuota_minima": "-280",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_0.5",
+      "prob": 0.949,
+      "cuota_justa": "-1871",
+      "cuota_minima": "-1175",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "10/10",
+        "visitante": "10/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_0.5",
+      "prob": 0.051,
+      "cuota_justa": "+1871",
+      "cuota_minima": "+1930",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "0/10",
+        "visitante": "0/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_1.5",
+      "prob": 0.873,
+      "cuota_justa": "-690",
+      "cuota_minima": "-557",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_1.5",
+      "prob": 0.127,
+      "cuota_justa": "+690",
+      "cuota_minima": "+714",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_2.5",
+      "prob": 0.664,
+      "cuota_justa": "-198",
+      "cuota_minima": "-181",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_2.5",
+      "prob": 0.336,
+      "cuota_justa": "+198",
+      "cuota_minima": "+207",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_3.5",
+      "prob": 0.446,
+      "cuota_justa": "+124",
+      "cuota_minima": "+131",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_3.5",
+      "prob": 0.554,
+      "cuota_justa": "-124",
+      "cuota_minima": "-116",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_4.5",
+      "prob": 0.26,
+      "cuota_justa": "+285",
+      "cuota_minima": "+297",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_4.5",
+      "prob": 0.74,
+      "cuota_justa": "-285",
+      "cuota_minima": "-255",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "ambos_anotan",
+      "seleccion": "si",
+      "prob": 0.669,
+      "cuota_justa": "-202",
+      "cuota_minima": "-185",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "ambos_anotan",
+      "seleccion": "no",
+      "prob": 0.331,
+      "cuota_justa": "+202",
+      "cuota_minima": "+212",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_0.5",
+      "prob": 0.748,
+      "cuota_justa": "-298",
+      "cuota_minima": "-265",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_0.5",
+      "prob": 0.252,
+      "cuota_justa": "+298",
+      "cuota_minima": "+310",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_0.5",
+      "prob": 0.87,
+      "cuota_justa": "-669",
+      "cuota_minima": "-543",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "9/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_0.5",
+      "prob": 0.13,
+      "cuota_justa": "+669",
+      "cuota_minima": "+693",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_1.5",
+      "prob": 0.401,
+      "cuota_justa": "+149",
+      "cuota_minima": "+157",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_1.5",
+      "prob": 0.599,
+      "cuota_justa": "-149",
+      "cuota_minima": "-138",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_1.5",
+      "prob": 0.605,
+      "cuota_justa": "-153",
+      "cuota_minima": "-142",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_1.5",
+      "prob": 0.395,
+      "cuota_justa": "+153",
+      "cuota_minima": "+161",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_2.5",
+      "prob": 0.162,
+      "cuota_justa": "+518",
+      "cuota_minima": "+537",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_2.5",
+      "prob": 0.838,
+      "cuota_justa": "-518",
+      "cuota_minima": "-437",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "9/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_2.5",
+      "prob": 0.334,
+      "cuota_justa": "+199",
+      "cuota_minima": "+209",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_2.5",
+      "prob": 0.666,
+      "cuota_justa": "-199",
+      "cuota_minima": "-182",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_1",
+      "prob": 0.236,
+      "cuota_justa": "+323",
+      "cuota_minima": "+336",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_X",
+      "prob": 0.356,
+      "cuota_justa": "+181",
+      "cuota_minima": "+190",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_2",
+      "prob": 0.408,
+      "cuota_justa": "+145",
+      "cuota_minima": "+153",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_mas_0.5",
+      "prob": 0.785,
+      "cuota_justa": "-366",
+      "cuota_minima": "-321",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_menos_0.5",
+      "prob": 0.215,
+      "cuota_justa": "+366",
+      "cuota_minima": "+380",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_mas_1.5",
+      "prob": 0.455,
+      "cuota_justa": "+120",
+      "cuota_minima": "+127",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_menos_1.5",
+      "prob": 0.545,
+      "cuota_justa": "-120",
+      "cuota_minima": "-112",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_-1.5",
+      "prob": 0.112,
+      "cuota_justa": "+794",
+      "cuota_minima": "+822",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_-1.5",
+      "prob": 0.311,
+      "cuota_justa": "+222",
+      "cuota_minima": "+232",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_-1",
+      "prob": 0.112,
+      "cuota_justa": "+679",
+      "cuota_minima": "+707",
+      "confianza": "alta",
+      "devolucion": 0.129,
+      "ultimos10": {
+        "local": "1/9",
+        "visitante": "1/7"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_-1",
+      "prob": 0.311,
+      "cuota_justa": "+158",
+      "cuota_minima": "+168",
+      "confianza": "alta",
+      "devolucion": 0.199,
+      "ultimos10": {
+        "local": "2/6",
+        "visitante": "3/8"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+0",
+      "prob": 0.24,
+      "cuota_justa": "+212",
+      "cuota_minima": "+225",
+      "confianza": "alta",
+      "devolucion": 0.25,
+      "ultimos10": {
+        "local": "2/8",
+        "visitante": "4/9"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+0",
+      "prob": 0.51,
+      "cuota_justa": "-212",
+      "cuota_minima": "-188",
+      "confianza": "alta",
+      "devolucion": 0.25,
+      "ultimos10": {
+        "local": "6/8",
+        "visitante": "5/9"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+1",
+      "prob": 0.49,
+      "cuota_justa": "-158",
+      "cuota_minima": "-143",
+      "confianza": "alta",
+      "devolucion": 0.199,
+      "ultimos10": {
+        "local": "4/6",
+        "visitante": "5/8"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+1",
+      "prob": 0.76,
+      "cuota_justa": "-679",
+      "cuota_minima": "-535",
+      "confianza": "alta",
+      "devolucion": 0.129,
+      "ultimos10": {
+        "local": "8/9",
+        "visitante": "6/7"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+1.5",
+      "prob": 0.689,
+      "cuota_justa": "-222",
+      "cuota_minima": "-202",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+1.5",
+      "prob": 0.888,
+      "cuota_justa": "-794",
+      "cuota_minima": "-626",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "9/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_7.5",
+      "prob": 0.731,
+      "cuota_justa": "-271",
+      "cuota_minima": "-228",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_7.5",
+      "prob": 0.269,
+      "cuota_justa": "+271",
+      "cuota_minima": "+290",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_8.5",
+      "prob": 0.626,
+      "cuota_justa": "-167",
+      "cuota_minima": "-147",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_8.5",
+      "prob": 0.374,
+      "cuota_justa": "+167",
+      "cuota_minima": "+181",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_9.5",
+      "prob": 0.518,
+      "cuota_justa": "-107",
+      "cuota_minima": "+103",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_9.5",
+      "prob": 0.482,
+      "cuota_justa": "+107",
+      "cuota_minima": "+118",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_10.5",
+      "prob": 0.406,
+      "cuota_justa": "+146",
+      "cuota_minima": "+159",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_10.5",
+      "prob": 0.594,
+      "cuota_justa": "-146",
+      "cuota_minima": "-130",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_11.5",
+      "prob": 0.309,
+      "cuota_justa": "+223",
+      "cuota_minima": "+240",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_11.5",
+      "prob": 0.691,
+      "cuota_justa": "-223",
+      "cuota_minima": "-192",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_2.5",
+      "prob": 0.773,
+      "cuota_justa": "-341",
+      "cuota_minima": "-279",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_2.5",
+      "prob": 0.227,
+      "cuota_justa": "+341",
+      "cuota_minima": "+364",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_3.5",
+      "prob": 0.588,
+      "cuota_justa": "-143",
+      "cuota_minima": "-127",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_3.5",
+      "prob": 0.412,
+      "cuota_justa": "+143",
+      "cuota_minima": "+155",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_4.5",
+      "prob": 0.402,
+      "cuota_justa": "+149",
+      "cuota_minima": "+162",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_4.5",
+      "prob": 0.598,
+      "cuota_justa": "-149",
+      "cuota_minima": "-132",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_5.5",
+      "prob": 0.253,
+      "cuota_justa": "+296",
+      "cuota_minima": "+316",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_5.5",
+      "prob": 0.747,
+      "cuota_justa": "-296",
+      "cuota_minima": "-246",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_6.5",
+      "prob": 0.141,
+      "cuota_justa": "+609",
+      "cuota_minima": "+644",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "0/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_6.5",
+      "prob": 0.859,
+      "cuota_justa": "-609",
+      "cuota_minima": "-449",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "10/10"
+      }
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "1",
+      "prob": 0.286,
+      "cuota_justa": "+250",
+      "cuota_minima": "+268",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "X",
+      "prob": 0.224,
+      "cuota_justa": "+346",
+      "cuota_minima": "+368",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "2",
+      "prob": 0.49,
+      "cuota_justa": "+104",
+      "cuota_minima": "+115",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Ricardo Pepi:mas_0.5",
+      "prob": 0.644,
+      "cuota_justa": "-181",
+      "cuota_minima": "-141",
+      "confianza": "baja",
+      "jugador": "Ricardo Pepi",
+      "jugador_id": "289120",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 1.146
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Ricardo Pepi:mas_1.5",
+      "prob": 0.293,
+      "cuota_justa": "+241",
+      "cuota_minima": "+276",
+      "confianza": "baja",
+      "jugador": "Ricardo Pepi",
+      "jugador_id": "289120",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 1.146
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Ricardo Pepi:mas_2.5",
+      "prob": 0.1,
+      "cuota_justa": "+904",
+      "cuota_minima": "+1005",
+      "confianza": "baja",
+      "jugador": "Ricardo Pepi",
+      "jugador_id": "289120",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 1.146
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Ruben Van Bommel:mas_0.5",
+      "prob": 0.493,
+      "cuota_justa": "+103",
+      "cuota_minima": "+124",
+      "confianza": "baja",
+      "jugador": "Ruben Van Bommel",
+      "jugador_id": "340252",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 0.722
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Ruben Van Bommel:mas_1.5",
+      "prob": 0.154,
+      "cuota_justa": "+548",
+      "cuota_minima": "+614",
+      "confianza": "baja",
+      "jugador": "Ruben Van Bommel",
+      "jugador_id": "340252",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 0.722
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Ivan Perisic:mas_0.5",
+      "prob": 0.405,
+      "cuota_justa": "+147",
+      "cuota_minima": "+172",
+      "confianza": "baja",
+      "jugador": "Ivan Perisic",
+      "jugador_id": "103485",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 0.54
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Ivan Perisic:mas_1.5",
+      "prob": 0.099,
+      "cuota_justa": "+908",
+      "cuota_minima": "+1009",
+      "confianza": "baja",
+      "jugador": "Ivan Perisic",
+      "jugador_id": "103485",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 0.54
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Kodai Sano:mas_0.5",
+      "prob": 0.346,
+      "cuota_justa": "+189",
+      "cuota_minima": "+219",
+      "confianza": "baja",
+      "jugador": "Kodai Sano",
+      "jugador_id": "341715",
+      "equipo": "PSV Eindhoven",
+      "posicion": "M",
+      "tiros_esperados": 0.432
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Kodai Sano:mas_1.5",
+      "prob": 0.07,
+      "cuota_justa": "+1322",
+      "cuota_minima": "+1465",
+      "confianza": "baja",
+      "jugador": "Kodai Sano",
+      "jugador_id": "341715",
+      "equipo": "PSV Eindhoven",
+      "posicion": "M",
+      "tiros_esperados": 0.432
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Guus Til:mas_0.5",
+      "prob": 0.344,
+      "cuota_justa": "+190",
+      "cuota_minima": "+220",
+      "confianza": "baja",
+      "jugador": "Guus Til",
+      "jugador_id": "240965",
+      "equipo": "PSV Eindhoven",
+      "posicion": "M",
+      "tiros_esperados": 0.43
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Guus Til:mas_1.5",
+      "prob": 0.07,
+      "cuota_justa": "+1335",
+      "cuota_minima": "+1479",
+      "confianza": "baja",
+      "jugador": "Guus Til",
+      "jugador_id": "240965",
+      "equipo": "PSV Eindhoven",
+      "posicion": "M",
+      "tiros_esperados": 0.43
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Paul Wanner:mas_0.5",
+      "prob": 0.269,
+      "cuota_justa": "+272",
+      "cuota_minima": "+310",
+      "confianza": "baja",
+      "jugador": "Paul Wanner",
+      "jugador_id": "333399",
+      "equipo": "PSV Eindhoven",
+      "posicion": "M",
+      "tiros_esperados": 0.308
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Julián Álvarez:mas_0.5",
+      "prob": 0.667,
+      "cuota_justa": "-200",
+      "cuota_minima": "-153",
+      "confianza": "baja",
+      "jugador": "Julián Álvarez",
+      "jugador_id": "277206",
+      "equipo": "Atlético Madrid",
+      "posicion": "F",
+      "tiros_esperados": 1.23
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Julián Álvarez:mas_1.5",
+      "prob": 0.32,
+      "cuota_justa": "+212",
+      "cuota_minima": "+244",
+      "confianza": "baja",
+      "jugador": "Julián Álvarez",
+      "jugador_id": "277206",
+      "equipo": "Atlético Madrid",
+      "posicion": "F",
+      "tiros_esperados": 1.23
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Julián Álvarez:mas_2.5",
+      "prob": 0.116,
+      "cuota_justa": "+763",
+      "cuota_minima": "+850",
+      "confianza": "baja",
+      "jugador": "Julián Álvarez",
+      "jugador_id": "277206",
+      "equipo": "Atlético Madrid",
+      "posicion": "F",
+      "tiros_esperados": 1.23
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Álex Baena:mas_0.5",
+      "prob": 0.441,
+      "cuota_justa": "+127",
+      "cuota_minima": "+150",
+      "confianza": "baja",
+      "jugador": "Álex Baena",
+      "jugador_id": "297373",
+      "equipo": "Atlético Madrid",
+      "posicion": "F",
+      "tiros_esperados": 0.611
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Álex Baena:mas_1.5",
+      "prob": 0.12,
+      "cuota_justa": "+734",
+      "cuota_minima": "+817",
+      "confianza": "baja",
+      "jugador": "Álex Baena",
+      "jugador_id": "297373",
+      "equipo": "Atlético Madrid",
+      "posicion": "F",
+      "tiros_esperados": 0.611
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Giuliano Simeone:mas_0.5",
+      "prob": 0.346,
+      "cuota_justa": "+189",
+      "cuota_minima": "+218",
+      "confianza": "baja",
+      "jugador": "Giuliano Simeone",
+      "jugador_id": "323838",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.433
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Giuliano Simeone:mas_1.5",
+      "prob": 0.07,
+      "cuota_justa": "+1319",
+      "cuota_minima": "+1461",
+      "confianza": "baja",
+      "jugador": "Giuliano Simeone",
+      "jugador_id": "323838",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.433
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Pablo Barrios:mas_0.5",
+      "prob": 0.268,
+      "cuota_justa": "+273",
+      "cuota_minima": "+310",
+      "confianza": "baja",
+      "jugador": "Pablo Barrios",
+      "jugador_id": "336634",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.308
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Johnny Cardoso:mas_0.5",
+      "prob": 0.231,
+      "cuota_justa": "+332",
+      "cuota_minima": "+376",
+      "confianza": "baja",
+      "jugador": "Johnny Cardoso",
+      "jugador_id": "290802",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.253
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Koke:mas_0.5",
+      "prob": 0.145,
+      "cuota_justa": "+588",
+      "cuota_minima": "+657",
+      "confianza": "baja",
+      "jugador": "Koke",
+      "jugador_id": "140791",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.137
+    }
+  ],
+  "estado": "pendiente",
+  "respaldo": {
+    "forma_local": {
+      "racha": "EPGPP",
+      "puntos": 4,
+      "de": 15,
+      "goles_favor": 4,
+      "goles_contra": 9,
+      "partidos": 5
+    },
+    "forma_visitante": {
+      "racha": "GGGPP",
+      "puntos": 9,
+      "de": 15,
+      "goles_favor": 14,
+      "goles_contra": 10,
+      "partidos": 5
+    },
+    "historial_directo": [
+      {
+        "fecha": "2025-12-09",
+        "local": "PSV Eindhoven",
+        "visitante": "Atlético Madrid",
+        "marcador": "2-3"
+      }
+    ]
+  },
+  "tiros_jugador": [
+    {
+      "jugador": "Ricardo Pepi",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 1.146,
+      "tasa90": 1.28,
+      "minutos_esperados": 75.0,
+      "minutos_historial": 253
+    },
+    {
+      "jugador": "Ruben Van Bommel",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 0.722,
+      "tasa90": 0.727,
+      "minutos_esperados": 83.2,
+      "minutos_historial": 416
+    },
+    {
+      "jugador": "Ivan Perisic",
+      "equipo": "PSV Eindhoven",
+      "posicion": "F",
+      "tiros_esperados": 0.54,
+      "tasa90": 0.582,
+      "minutos_esperados": 77.7,
+      "minutos_historial": 941
+    },
+    {
+      "jugador": "Kodai Sano",
+      "equipo": "PSV Eindhoven",
+      "posicion": "M",
+      "tiros_esperados": 0.432,
+      "tasa90": 0.426,
+      "minutos_esperados": 85.0,
+      "minutos_historial": 438
+    },
+    {
+      "jugador": "Guus Til",
+      "equipo": "PSV Eindhoven",
+      "posicion": "M",
+      "tiros_esperados": 0.43,
+      "tasa90": 0.437,
+      "minutos_esperados": 82.3,
+      "minutos_historial": 1033
+    },
+    {
+      "jugador": "Paul Wanner",
+      "equipo": "PSV Eindhoven",
+      "posicion": "M",
+      "tiros_esperados": 0.308,
+      "tasa90": 0.324,
+      "minutos_esperados": 79.8,
+      "minutos_historial": 440
+    },
+    {
+      "jugador": "Julián Álvarez",
+      "equipo": "Atlético Madrid",
+      "posicion": "F",
+      "tiros_esperados": 1.23,
+      "tasa90": 1.415,
+      "minutos_esperados": 78.0,
+      "minutos_historial": 2390
+    },
+    {
+      "jugador": "Álex Baena",
+      "equipo": "Atlético Madrid",
+      "posicion": "F",
+      "tiros_esperados": 0.611,
+      "tasa90": 0.781,
+      "minutos_esperados": 70.3,
+      "minutos_historial": 2622
+    },
+    {
+      "jugador": "Giuliano Simeone",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.433,
+      "tasa90": 0.496,
+      "minutos_esperados": 78.3,
+      "minutos_historial": 3033
+    },
+    {
+      "jugador": "Pablo Barrios",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.308,
+      "tasa90": 0.389,
+      "minutos_esperados": 71.0,
+      "minutos_historial": 1680
+    },
+    {
+      "jugador": "Johnny Cardoso",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.253,
+      "tasa90": 0.288,
+      "minutos_esperados": 78.9,
+      "minutos_historial": 1801
+    },
+    {
+      "jugador": "Koke",
+      "equipo": "Atlético Madrid",
+      "posicion": "M",
+      "tiros_esperados": 0.137,
+      "tasa90": 0.158,
+      "minutos_esperados": 77.9,
+      "minutos_historial": 2515
+    }
+  ],
+  "id": "P-20261209-20443c",
+  "creado": "2026-12-09T12:10:14.537498-07:00"
+}
