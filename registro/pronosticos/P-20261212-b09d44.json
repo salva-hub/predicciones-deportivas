@@ -1,0 +1,1333 @@
+{
+  "deporte": "futbol",
+  "liga": "laliga",
+  "partido": "Real Betis vs Racing Santander",
+  "local": "Real Betis",
+  "visitante": "Racing Santander",
+  "espn_id": "401882775",
+  "inicio_utc": "2026-12-12T20:00:00+00:00",
+  "inicio_sonora": "2026-12-12 13:00",
+  "estadio": "Estadio La Cartuja",
+  "techado": true,
+  "neutral": false,
+  "pago_anticipado": true,
+  "clima": {
+    "temperatura_c": 11.35,
+    "lluvia_mm_h": 0.0,
+    "viento_kmh": 0.9500000000000001,
+    "altitud_m": 15.0
+  },
+  "arbitro": "Miguel Ángel Ortiz Arias",
+  "factor_arbitro": 0.922,
+  "pinnacle": {
+    "1": 1.44,
+    "X": 5.43,
+    "2": 6.53,
+    "mas_2.5": 1.307,
+    "menos_2.5": 4.255
+  },
+  "goles_esperados": [
+    2.77,
+    1.25
+  ],
+  "modelo_1x2": {
+    "1": 0.729,
+    "X": 0.16,
+    "2": 0.19
+  },
+  "marcadores_probables": [
+    [
+      "2-1",
+      0.0860838304056288
+    ],
+    [
+      "3-1",
+      0.07943832270661397
+    ],
+    [
+      "2-0",
+      0.0686714138237653
+    ]
+  ],
+  "notas": [
+    "Base: Pinnacle sin margen (modelo solo como referencia)",
+    "Goles esperados del modelo solo: 2.91 – 1.32",
+    "Pago anticipado de Winpot: el ganador local/visitante incluye la probabilidad de ir 2 goles arriba y no ganar (local +3.0%, visitante +4.3%)",
+    "Córners esperados: 14.2",
+    "Tarjetas esperadas: 4.6 (factor árbitro x0.92)",
+    "Tiros a puerta de jugador de Real Betis: 50 partidos (temporada actual y anterior)",
+    "Tiros a puerta de jugador de Racing Santander: 15 partidos (temporada actual y anterior)",
+    "Tiros a puerta de jugador: alineación oficial de ESPN; modelo Poisson con tasa por 90, minutos y rival; confianza siempre baja; solo con valor de 10% o más"
+  ],
+  "confianza": "alta",
+  "selecciones": [
+    {
+      "mercado": "ganador",
+      "seleccion": "1",
+      "prob": 0.715,
+      "cuota_justa": "-251",
+      "cuota_minima": "-226",
+      "confianza": "alta",
+      "prob_sin_pago_anticipado": 0.685,
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "ganador",
+      "seleccion": "X",
+      "prob": 0.173,
+      "cuota_justa": "+479",
+      "cuota_minima": "+497",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "ganador",
+      "seleccion": "2",
+      "prob": 0.185,
+      "cuota_justa": "+439",
+      "cuota_minima": "+456",
+      "confianza": "alta",
+      "prob_sin_pago_anticipado": 0.143,
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_0.5",
+      "prob": 0.976,
+      "cuota_justa": "-4033",
+      "cuota_minima": "-1800",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "9/10",
+        "visitante": "10/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_0.5",
+      "prob": 0.024,
+      "cuota_justa": "+4033",
+      "cuota_minima": "+4158",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "0/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_1.5",
+      "prob": 0.916,
+      "cuota_justa": "-1094",
+      "cuota_minima": "-805",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "10/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_1.5",
+      "prob": 0.084,
+      "cuota_justa": "+1094",
+      "cuota_minima": "+1131",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "0/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_2.5",
+      "prob": 0.765,
+      "cuota_justa": "-326",
+      "cuota_minima": "-288",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_2.5",
+      "prob": 0.235,
+      "cuota_justa": "+326",
+      "cuota_minima": "+339",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_3.5",
+      "prob": 0.571,
+      "cuota_justa": "-133",
+      "cuota_minima": "-124",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_3.5",
+      "prob": 0.429,
+      "cuota_justa": "+133",
+      "cuota_minima": "+140",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_4.5",
+      "prob": 0.375,
+      "cuota_justa": "+166",
+      "cuota_minima": "+175",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_4.5",
+      "prob": 0.625,
+      "cuota_justa": "-166",
+      "cuota_minima": "-154",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "ambos_anotan",
+      "seleccion": "si",
+      "prob": 0.676,
+      "cuota_justa": "-209",
+      "cuota_minima": "-190",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "ambos_anotan",
+      "seleccion": "no",
+      "prob": 0.324,
+      "cuota_justa": "+209",
+      "cuota_minima": "+218",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_0.5",
+      "prob": 0.937,
+      "cuota_justa": "-1493",
+      "cuota_minima": "-1010",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "10/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_0.5",
+      "prob": 0.063,
+      "cuota_justa": "+1493",
+      "cuota_minima": "+1541",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "0/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_0.5",
+      "prob": 0.715,
+      "cuota_justa": "-250",
+      "cuota_minima": "-226",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_0.5",
+      "prob": 0.285,
+      "cuota_justa": "+250",
+      "cuota_minima": "+261",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_1.5",
+      "prob": 0.763,
+      "cuota_justa": "-323",
+      "cuota_minima": "-286",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_1.5",
+      "prob": 0.237,
+      "cuota_justa": "+323",
+      "cuota_minima": "+336",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_1.5",
+      "prob": 0.357,
+      "cuota_justa": "+180",
+      "cuota_minima": "+189",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_1.5",
+      "prob": 0.643,
+      "cuota_justa": "-180",
+      "cuota_minima": "-166",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_2.5",
+      "prob": 0.523,
+      "cuota_justa": "-110",
+      "cuota_minima": "-103",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_2.5",
+      "prob": 0.477,
+      "cuota_justa": "+110",
+      "cuota_minima": "+116",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_2.5",
+      "prob": 0.132,
+      "cuota_justa": "+656",
+      "cuota_minima": "+679",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_2.5",
+      "prob": 0.868,
+      "cuota_justa": "-656",
+      "cuota_minima": "-534",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_1",
+      "prob": 0.531,
+      "cuota_justa": "-113",
+      "cuota_minima": "-106",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_X",
+      "prob": 0.301,
+      "cuota_justa": "+233",
+      "cuota_minima": "+243",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_2",
+      "prob": 0.168,
+      "cuota_justa": "+494",
+      "cuota_minima": "+513",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_mas_0.5",
+      "prob": 0.836,
+      "cuota_justa": "-511",
+      "cuota_minima": "-431",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_menos_0.5",
+      "prob": 0.164,
+      "cuota_justa": "+511",
+      "cuota_minima": "+530",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_mas_1.5",
+      "prob": 0.54,
+      "cuota_justa": "-117",
+      "cuota_minima": "-110",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_menos_1.5",
+      "prob": 0.46,
+      "cuota_justa": "+117",
+      "cuota_minima": "+124",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_-1.5",
+      "prob": 0.488,
+      "cuota_justa": "+105",
+      "cuota_minima": "+111",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_-1.5",
+      "prob": 0.057,
+      "cuota_justa": "+1653",
+      "cuota_minima": "+1706",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_-1",
+      "prob": 0.488,
+      "cuota_justa": "-155",
+      "cuota_minima": "-141",
+      "confianza": "alta",
+      "devolucion": 0.196,
+      "ultimos10": {
+        "local": "2/7",
+        "visitante": "4/9"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_-1",
+      "prob": 0.057,
+      "cuota_justa": "+1503",
+      "cuota_minima": "+1557",
+      "confianza": "alta",
+      "devolucion": 0.086,
+      "ultimos10": {
+        "local": "1/9",
+        "visitante": "1/7"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+0",
+      "prob": 0.685,
+      "cuota_justa": "-480",
+      "cuota_minima": "-396",
+      "confianza": "alta",
+      "devolucion": 0.173,
+      "ultimos10": {
+        "local": "5/7",
+        "visitante": "5/9"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+0",
+      "prob": 0.143,
+      "cuota_justa": "+480",
+      "cuota_minima": "+502",
+      "confianza": "alta",
+      "devolucion": 0.173,
+      "ultimos10": {
+        "local": "2/7",
+        "visitante": "4/9"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+1",
+      "prob": 0.857,
+      "cuota_justa": "-1503",
+      "cuota_minima": "-985",
+      "confianza": "alta",
+      "devolucion": 0.086,
+      "ultimos10": {
+        "local": "8/9",
+        "visitante": "6/7"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+1",
+      "prob": 0.315,
+      "cuota_justa": "+155",
+      "cuota_minima": "+165",
+      "confianza": "alta",
+      "devolucion": 0.196,
+      "ultimos10": {
+        "local": "5/7",
+        "visitante": "5/9"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+1.5",
+      "prob": 0.943,
+      "cuota_justa": "-1653",
+      "cuota_minima": "-1083",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "9/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+1.5",
+      "prob": 0.512,
+      "cuota_justa": "-105",
+      "cuota_minima": "+102",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_7.5",
+      "prob": 0.866,
+      "cuota_justa": "-644",
+      "cuota_minima": "-469",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_7.5",
+      "prob": 0.134,
+      "cuota_justa": "+644",
+      "cuota_minima": "+681",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_8.5",
+      "prob": 0.79,
+      "cuota_justa": "-376",
+      "cuota_minima": "-303",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_8.5",
+      "prob": 0.21,
+      "cuota_justa": "+376",
+      "cuota_minima": "+400",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_9.5",
+      "prob": 0.711,
+      "cuota_justa": "-246",
+      "cuota_minima": "-209",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_9.5",
+      "prob": 0.289,
+      "cuota_justa": "+246",
+      "cuota_minima": "+264",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_10.5",
+      "prob": 0.603,
+      "cuota_justa": "-152",
+      "cuota_minima": "-134",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_10.5",
+      "prob": 0.397,
+      "cuota_justa": "+152",
+      "cuota_minima": "+165",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_11.5",
+      "prob": 0.505,
+      "cuota_justa": "-102",
+      "cuota_minima": "+109",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_11.5",
+      "prob": 0.495,
+      "cuota_justa": "+102",
+      "cuota_minima": "+113",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_2.5",
+      "prob": 0.809,
+      "cuota_justa": "-423",
+      "cuota_minima": "-335",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_2.5",
+      "prob": 0.191,
+      "cuota_justa": "+423",
+      "cuota_minima": "+449",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_3.5",
+      "prob": 0.642,
+      "cuota_justa": "-179",
+      "cuota_minima": "-157",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_3.5",
+      "prob": 0.358,
+      "cuota_justa": "+179",
+      "cuota_minima": "+193",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_4.5",
+      "prob": 0.462,
+      "cuota_justa": "+116",
+      "cuota_minima": "+128",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_4.5",
+      "prob": 0.538,
+      "cuota_justa": "-116",
+      "cuota_minima": "-104",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_5.5",
+      "prob": 0.317,
+      "cuota_justa": "+215",
+      "cuota_minima": "+232",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_5.5",
+      "prob": 0.683,
+      "cuota_justa": "-215",
+      "cuota_minima": "-186",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_6.5",
+      "prob": 0.191,
+      "cuota_justa": "+424",
+      "cuota_minima": "+451",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_6.5",
+      "prob": 0.809,
+      "cuota_justa": "-424",
+      "cuota_minima": "-335",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "1",
+      "prob": 0.33,
+      "cuota_justa": "+203",
+      "cuota_minima": "+219",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "X",
+      "prob": 0.231,
+      "cuota_justa": "+333",
+      "cuota_minima": "+355",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "2",
+      "prob": 0.439,
+      "cuota_justa": "+128",
+      "cuota_minima": "+140",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Cucho Hernández:mas_0.5",
+      "prob": 0.692,
+      "cuota_justa": "-225",
+      "cuota_minima": "-169",
+      "confianza": "baja",
+      "jugador": "Cucho Hernández",
+      "jugador_id": "336809",
+      "equipo": "Real Betis",
+      "posicion": "F",
+      "tiros_esperados": 1.331
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Cucho Hernández:mas_1.5",
+      "prob": 0.353,
+      "cuota_justa": "+183",
+      "cuota_minima": "+212",
+      "confianza": "baja",
+      "jugador": "Cucho Hernández",
+      "jugador_id": "336809",
+      "equipo": "Real Betis",
+      "posicion": "F",
+      "tiros_esperados": 1.331
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Cucho Hernández:mas_2.5",
+      "prob": 0.137,
+      "cuota_justa": "+632",
+      "cuota_minima": "+705",
+      "confianza": "baja",
+      "jugador": "Cucho Hernández",
+      "jugador_id": "336809",
+      "equipo": "Real Betis",
+      "posicion": "F",
+      "tiros_esperados": 1.331
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Isco:mas_0.5",
+      "prob": 0.678,
+      "cuota_justa": "-210",
+      "cuota_minima": "-160",
+      "confianza": "baja",
+      "jugador": "Isco",
+      "jugador_id": "143564",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 1.273
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Isco:mas_1.5",
+      "prob": 0.334,
+      "cuota_justa": "+199",
+      "cuota_minima": "+230",
+      "confianza": "baja",
+      "jugador": "Isco",
+      "jugador_id": "143564",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 1.273
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Isco:mas_2.5",
+      "prob": 0.124,
+      "cuota_justa": "+703",
+      "cuota_minima": "+784",
+      "confianza": "baja",
+      "jugador": "Isco",
+      "jugador_id": "143564",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 1.273
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Abde Ezzalzouli:mas_0.5",
+      "prob": 0.676,
+      "cuota_justa": "-209",
+      "cuota_minima": "-159",
+      "confianza": "baja",
+      "jugador": "Abde Ezzalzouli",
+      "jugador_id": "300912",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 1.266
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Abde Ezzalzouli:mas_1.5",
+      "prob": 0.332,
+      "cuota_justa": "+201",
+      "cuota_minima": "+232",
+      "confianza": "baja",
+      "jugador": "Abde Ezzalzouli",
+      "jugador_id": "300912",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 1.266
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Abde Ezzalzouli:mas_2.5",
+      "prob": 0.123,
+      "cuota_justa": "+712",
+      "cuota_minima": "+793",
+      "confianza": "baja",
+      "jugador": "Abde Ezzalzouli",
+      "jugador_id": "300912",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 1.266
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Rodrigo Riquelme:mas_0.5",
+      "prob": 0.553,
+      "cuota_justa": "-124",
+      "cuota_minima": "-100",
+      "confianza": "baja",
+      "jugador": "Rodrigo Riquelme",
+      "jugador_id": "70224",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.869
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Rodrigo Riquelme:mas_1.5",
+      "prob": 0.202,
+      "cuota_justa": "+396",
+      "cuota_minima": "+446",
+      "confianza": "baja",
+      "jugador": "Rodrigo Riquelme",
+      "jugador_id": "70224",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.869
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Rodrigo Riquelme:mas_2.5",
+      "prob": 0.054,
+      "cuota_justa": "+1766",
+      "cuota_minima": "+1953",
+      "confianza": "baja",
+      "jugador": "Rodrigo Riquelme",
+      "jugador_id": "70224",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.869
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Nelson Deossa:mas_0.5",
+      "prob": 0.466,
+      "cuota_justa": "+115",
+      "cuota_minima": "+137",
+      "confianza": "baja",
+      "jugador": "Nelson Deossa",
+      "jugador_id": "322908",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.662
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Nelson Deossa:mas_1.5",
+      "prob": 0.135,
+      "cuota_justa": "+639",
+      "cuota_minima": "+713",
+      "confianza": "baja",
+      "jugador": "Nelson Deossa",
+      "jugador_id": "322908",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.662
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Marc Roca:mas_0.5",
+      "prob": 0.296,
+      "cuota_justa": "+238",
+      "cuota_minima": "+272",
+      "confianza": "baja",
+      "jugador": "Marc Roca",
+      "jugador_id": "242008",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.351
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Marc Roca:mas_1.5",
+      "prob": 0.051,
+      "cuota_justa": "+1862",
+      "cuota_minima": "+2059",
+      "confianza": "baja",
+      "jugador": "Marc Roca",
+      "jugador_id": "242008",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.351
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Yassir Zabiri:mas_0.5",
+      "prob": 0.734,
+      "cuota_justa": "-276",
+      "cuota_minima": "-200",
+      "confianza": "baja",
+      "jugador": "Yassir Zabiri",
+      "jugador_id": "390389",
+      "equipo": "Racing Santander",
+      "posicion": "F",
+      "tiros_esperados": 1.523
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Yassir Zabiri:mas_1.5",
+      "prob": 0.412,
+      "cuota_justa": "+143",
+      "cuota_minima": "+168",
+      "confianza": "baja",
+      "jugador": "Yassir Zabiri",
+      "jugador_id": "390389",
+      "equipo": "Racing Santander",
+      "posicion": "F",
+      "tiros_esperados": 1.523
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Yassir Zabiri:mas_2.5",
+      "prob": 0.179,
+      "cuota_justa": "+459",
+      "cuota_minima": "+516",
+      "confianza": "baja",
+      "jugador": "Yassir Zabiri",
+      "jugador_id": "390389",
+      "equipo": "Racing Santander",
+      "posicion": "F",
+      "tiros_esperados": 1.523
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Iker Luque:mas_0.5",
+      "prob": 0.48,
+      "cuota_justa": "+108",
+      "cuota_minima": "+130",
+      "confianza": "baja",
+      "jugador": "Iker Luque",
+      "jugador_id": "417258",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.693
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Iker Luque:mas_1.5",
+      "prob": 0.145,
+      "cuota_justa": "+590",
+      "cuota_minima": "+659",
+      "confianza": "baja",
+      "jugador": "Iker Luque",
+      "jugador_id": "417258",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.693
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Sergio Canales:mas_0.5",
+      "prob": 0.465,
+      "cuota_justa": "+115",
+      "cuota_minima": "+137",
+      "confianza": "baja",
+      "jugador": "Sergio Canales",
+      "jugador_id": "125383",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.66
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Sergio Canales:mas_1.5",
+      "prob": 0.135,
+      "cuota_justa": "+642",
+      "cuota_minima": "+717",
+      "confianza": "baja",
+      "jugador": "Sergio Canales",
+      "jugador_id": "125383",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.66
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "André Almeida:mas_0.5",
+      "prob": 0.334,
+      "cuota_justa": "+199",
+      "cuota_minima": "+230",
+      "confianza": "baja",
+      "jugador": "André Almeida",
+      "jugador_id": "286604",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.412
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "André Almeida:mas_1.5",
+      "prob": 0.065,
+      "cuota_justa": "+1429",
+      "cuota_minima": "+1582",
+      "confianza": "baja",
+      "jugador": "André Almeida",
+      "jugador_id": "286604",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.412
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Iñigo Vicente:mas_0.5",
+      "prob": 0.316,
+      "cuota_justa": "+217",
+      "cuota_minima": "+249",
+      "confianza": "baja",
+      "jugador": "Iñigo Vicente",
+      "jugador_id": "284699",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.382
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Iñigo Vicente:mas_1.5",
+      "prob": 0.058,
+      "cuota_justa": "+1624",
+      "cuota_minima": "+1797",
+      "confianza": "baja",
+      "jugador": "Iñigo Vicente",
+      "jugador_id": "284699",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.382
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Matteo Prati:mas_0.5",
+      "prob": 0.167,
+      "cuota_justa": "+499",
+      "cuota_minima": "+559",
+      "confianza": "baja",
+      "jugador": "Matteo Prati",
+      "jugador_id": "107960",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.165
+    }
+  ],
+  "estado": "pendiente",
+  "respaldo": {
+    "forma_local": {
+      "racha": "GGEPG",
+      "puntos": 10,
+      "de": 15,
+      "goles_favor": 11,
+      "goles_contra": 8,
+      "partidos": 5
+    },
+    "forma_visitante": {
+      "racha": "PGGGP",
+      "puntos": 9,
+      "de": 15,
+      "goles_favor": 9,
+      "goles_contra": 9,
+      "partidos": 5
+    },
+    "historial_directo": []
+  },
+  "tiros_jugador": [
+    {
+      "jugador": "Cucho Hernández",
+      "equipo": "Real Betis",
+      "posicion": "F",
+      "tiros_esperados": 1.331,
+      "tasa90": 1.052,
+      "minutos_esperados": 81.5,
+      "minutos_historial": 3076
+    },
+    {
+      "jugador": "Isco",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 1.273,
+      "tasa90": 1.208,
+      "minutos_esperados": 67.8,
+      "minutos_historial": 1080
+    },
+    {
+      "jugador": "Abde Ezzalzouli",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 1.266,
+      "tasa90": 0.978,
+      "minutos_esperados": 83.4,
+      "minutos_historial": 3188
+    },
+    {
+      "jugador": "Rodrigo Riquelme",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.869,
+      "tasa90": 0.844,
+      "minutos_esperados": 66.3,
+      "minutos_historial": 1100
+    },
+    {
+      "jugador": "Nelson Deossa",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.662,
+      "tasa90": 0.593,
+      "minutos_esperados": 71.9,
+      "minutos_historial": 1303
+    },
+    {
+      "jugador": "Marc Roca",
+      "equipo": "Real Betis",
+      "posicion": "M",
+      "tiros_esperados": 0.351,
+      "tasa90": 0.269,
+      "minutos_esperados": 83.8,
+      "minutos_historial": 3071
+    },
+    {
+      "jugador": "Yassir Zabiri",
+      "equipo": "Racing Santander",
+      "posicion": "F",
+      "tiros_esperados": 1.523,
+      "tasa90": 1.749,
+      "minutos_esperados": 82.7,
+      "minutos_historial": 1070
+    },
+    {
+      "jugador": "Iker Luque",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.693,
+      "tasa90": 0.796,
+      "minutos_esperados": 82.7,
+      "minutos_historial": 566
+    },
+    {
+      "jugador": "Sergio Canales",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.66,
+      "tasa90": 0.8,
+      "minutos_esperados": 78.3,
+      "minutos_historial": 1123
+    },
+    {
+      "jugador": "André Almeida",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.412,
+      "tasa90": 0.695,
+      "minutos_esperados": 56.3,
+      "minutos_historial": 325
+    },
+    {
+      "jugador": "Iñigo Vicente",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.382,
+      "tasa90": 0.426,
+      "minutos_esperados": 85.0,
+      "minutos_historial": 1236
+    },
+    {
+      "jugador": "Matteo Prati",
+      "equipo": "Racing Santander",
+      "posicion": "M",
+      "tiros_esperados": 0.165,
+      "tasa90": 0.2,
+      "minutos_esperados": 78.4,
+      "minutos_historial": 893
+    }
+  ],
+  "id": "P-20261212-b09d44",
+  "creado": "2026-12-12T12:04:03.480023-07:00"
+}
