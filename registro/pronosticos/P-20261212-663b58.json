@@ -1,0 +1,1276 @@
+{
+  "deporte": "futbol",
+  "liga": "serie_a",
+  "partido": "Como vs Bologna",
+  "local": "Como",
+  "visitante": "Bologna",
+  "espn_id": "401874821",
+  "inicio_utc": "2026-12-12T19:45:00+00:00",
+  "inicio_sonora": "2026-12-12 12:45",
+  "estadio": "Giuseppe Sinigaglia",
+  "techado": false,
+  "neutral": false,
+  "pago_anticipado": true,
+  "clima": null,
+  "arbitro": "Marco Guida",
+  "factor_arbitro": 0.997,
+  "pinnacle": {
+    "1": 1.606060606060606,
+    "X": 4.05,
+    "2": 6.25,
+    "mas_2.5": 1.7874015748031495,
+    "menos_2.5": 2.12
+  },
+  "goles_esperados": [
+    1.97,
+    0.89
+  ],
+  "modelo_1x2": {
+    "1": 0.549,
+    "X": 0.252,
+    "2": 0.225
+  },
+  "marcadores_probables": [
+    [
+      "1-1",
+      0.11276886056299129
+    ],
+    [
+      "2-0",
+      0.11104929713307109
+    ],
+    [
+      "1-0",
+      0.10055756724339479
+    ]
+  ],
+  "notas": [
+    "Base: Pinnacle sin margen (modelo solo como referencia)",
+    "Goles esperados del modelo solo: 1.48 – 0.80",
+    "Pago anticipado de Winpot: el ganador local/visitante incluye la probabilidad de ir 2 goles arriba y no ganar (local +1.7%, visitante +2.1%)",
+    "Córners esperados: 8.6",
+    "Tarjetas esperadas: 4.7 (factor árbitro x1.00)",
+    "Modelo y Pinnacle discrepan mucho en goles_2.5: baja la confianza de los mercados relacionados",
+    "Tiros a puerta de jugador de Como: 50 partidos (temporada actual y anterior)",
+    "Tiros a puerta de jugador de Bologna: 50 partidos (temporada actual y anterior)",
+    "Tiros a puerta de jugador: alineación oficial de ESPN; modelo Poisson con tasa por 90, minutos y rival; confianza siempre baja; solo con valor de 10% o más"
+  ],
+  "confianza": "alta",
+  "selecciones": [
+    {
+      "mercado": "ganador",
+      "seleccion": "1",
+      "prob": 0.63,
+      "cuota_justa": "-170",
+      "cuota_minima": "-157",
+      "confianza": "media",
+      "prob_sin_pago_anticipado": 0.613,
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "ganador",
+      "seleccion": "X",
+      "prob": 0.236,
+      "cuota_justa": "+324",
+      "cuota_minima": "+337",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "ganador",
+      "seleccion": "2",
+      "prob": 0.172,
+      "cuota_justa": "+481",
+      "cuota_minima": "+499",
+      "confianza": "alta",
+      "prob_sin_pago_anticipado": 0.151,
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_0.5",
+      "prob": 0.93,
+      "cuota_justa": "-1337",
+      "cuota_minima": "-934",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "9/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_0.5",
+      "prob": 0.07,
+      "cuota_justa": "+1337",
+      "cuota_minima": "+1381",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_1.5",
+      "prob": 0.791,
+      "cuota_justa": "-379",
+      "cuota_minima": "-331",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_1.5",
+      "prob": 0.209,
+      "cuota_justa": "+379",
+      "cuota_minima": "+393",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_2.5",
+      "prob": 0.545,
+      "cuota_justa": "-120",
+      "cuota_minima": "-112",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_2.5",
+      "prob": 0.455,
+      "cuota_justa": "+120",
+      "cuota_minima": "+127",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_3.5",
+      "prob": 0.321,
+      "cuota_justa": "+211",
+      "cuota_minima": "+221",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_3.5",
+      "prob": 0.679,
+      "cuota_justa": "-211",
+      "cuota_minima": "-193",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "mas_4.5",
+      "prob": 0.162,
+      "cuota_justa": "+519",
+      "cuota_minima": "+538",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "0/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles",
+      "seleccion": "menos_4.5",
+      "prob": 0.838,
+      "cuota_justa": "-519",
+      "cuota_minima": "-437",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "10/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "ambos_anotan",
+      "seleccion": "si",
+      "prob": 0.52,
+      "cuota_justa": "-108",
+      "cuota_minima": "-101",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "2/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "ambos_anotan",
+      "seleccion": "no",
+      "prob": 0.48,
+      "cuota_justa": "+108",
+      "cuota_minima": "+115",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "8/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_0.5",
+      "prob": 0.86,
+      "cuota_justa": "-616",
+      "cuota_minima": "-507",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_0.5",
+      "prob": 0.14,
+      "cuota_justa": "+616",
+      "cuota_minima": "+638",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_0.5",
+      "prob": 0.59,
+      "cuota_justa": "-144",
+      "cuota_minima": "-133",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_0.5",
+      "prob": 0.41,
+      "cuota_justa": "+144",
+      "cuota_minima": "+151",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_1.5",
+      "prob": 0.585,
+      "cuota_justa": "-141",
+      "cuota_minima": "-131",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_1.5",
+      "prob": 0.415,
+      "cuota_justa": "+141",
+      "cuota_minima": "+149",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_1.5",
+      "prob": 0.224,
+      "cuota_justa": "+346",
+      "cuota_minima": "+360",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_1.5",
+      "prob": 0.776,
+      "cuota_justa": "-346",
+      "cuota_minima": "-305",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_mas_2.5",
+      "prob": 0.315,
+      "cuota_justa": "+218",
+      "cuota_minima": "+228",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "local_menos_2.5",
+      "prob": 0.685,
+      "cuota_justa": "-218",
+      "cuota_minima": "-198",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_mas_2.5",
+      "prob": 0.061,
+      "cuota_justa": "+1530",
+      "cuota_minima": "+1580",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "0/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "goles_equipo",
+      "seleccion": "visitante_menos_2.5",
+      "prob": 0.939,
+      "cuota_justa": "-1530",
+      "cuota_minima": "-1027",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "10/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_1",
+      "prob": 0.457,
+      "cuota_justa": "+119",
+      "cuota_minima": "+126",
+      "confianza": "media"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_X",
+      "prob": 0.383,
+      "cuota_justa": "+161",
+      "cuota_minima": "+169",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_2",
+      "prob": 0.16,
+      "cuota_justa": "+525",
+      "cuota_minima": "+544",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_mas_0.5",
+      "prob": 0.724,
+      "cuota_justa": "-262",
+      "cuota_minima": "-236",
+      "confianza": "media"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_menos_0.5",
+      "prob": 0.276,
+      "cuota_justa": "+262",
+      "cuota_minima": "+273",
+      "confianza": "media"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_mas_1.5",
+      "prob": 0.368,
+      "cuota_justa": "+171",
+      "cuota_minima": "+180",
+      "confianza": "media"
+    },
+    {
+      "mercado": "primer_tiempo",
+      "seleccion": "pt_menos_1.5",
+      "prob": 0.632,
+      "cuota_justa": "-171",
+      "cuota_minima": "-158",
+      "confianza": "media"
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_-1.5",
+      "prob": 0.38,
+      "cuota_justa": "+163",
+      "cuota_minima": "+171",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_-1.5",
+      "prob": 0.052,
+      "cuota_justa": "+1819",
+      "cuota_minima": "+1877",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "2/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_-1",
+      "prob": 0.38,
+      "cuota_justa": "+102",
+      "cuota_minima": "+110",
+      "confianza": "media",
+      "devolucion": 0.233,
+      "ultimos10": {
+        "local": "5/9",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_-1",
+      "prob": 0.052,
+      "cuota_justa": "+1630",
+      "cuota_minima": "+1688",
+      "confianza": "alta",
+      "devolucion": 0.099,
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "2/6"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+0",
+      "prob": 0.613,
+      "cuota_justa": "-407",
+      "cuota_minima": "-339",
+      "confianza": "alta",
+      "devolucion": 0.236,
+      "ultimos10": {
+        "local": "6/9",
+        "visitante": "1/7"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+0",
+      "prob": 0.151,
+      "cuota_justa": "+407",
+      "cuota_minima": "+427",
+      "confianza": "alta",
+      "devolucion": 0.236,
+      "ultimos10": {
+        "local": "3/9",
+        "visitante": "6/7"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+1",
+      "prob": 0.849,
+      "cuota_justa": "-1630",
+      "cuota_minima": "-1034",
+      "confianza": "alta",
+      "devolucion": 0.099,
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "4/6"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+1",
+      "prob": 0.387,
+      "cuota_justa": "-102",
+      "cuota_minima": "+107",
+      "confianza": "alta",
+      "devolucion": 0.233,
+      "ultimos10": {
+        "local": "4/9",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "local_+1.5",
+      "prob": 0.948,
+      "cuota_justa": "-1819",
+      "cuota_minima": "-1154",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "8/10"
+      }
+    },
+    {
+      "mercado": "handicap",
+      "seleccion": "visitante_+1.5",
+      "prob": 0.62,
+      "cuota_justa": "-163",
+      "cuota_minima": "-151",
+      "confianza": "media",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_7.5",
+      "prob": 0.634,
+      "cuota_justa": "-173",
+      "cuota_minima": "-152",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_7.5",
+      "prob": 0.366,
+      "cuota_justa": "+173",
+      "cuota_minima": "+188",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_8.5",
+      "prob": 0.52,
+      "cuota_justa": "-108",
+      "cuota_minima": "+103",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_8.5",
+      "prob": 0.48,
+      "cuota_justa": "+108",
+      "cuota_minima": "+119",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_9.5",
+      "prob": 0.405,
+      "cuota_justa": "+147",
+      "cuota_minima": "+159",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_9.5",
+      "prob": 0.595,
+      "cuota_justa": "-147",
+      "cuota_minima": "-130",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_10.5",
+      "prob": 0.313,
+      "cuota_justa": "+219",
+      "cuota_minima": "+236",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_10.5",
+      "prob": 0.687,
+      "cuota_justa": "-219",
+      "cuota_minima": "-189",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "mas_11.5",
+      "prob": 0.221,
+      "cuota_justa": "+352",
+      "cuota_minima": "+375",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "corners",
+      "seleccion": "menos_11.5",
+      "prob": 0.779,
+      "cuota_justa": "-352",
+      "cuota_minima": "-287",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_2.5",
+      "prob": 0.787,
+      "cuota_justa": "-370",
+      "cuota_minima": "-299",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "6/10",
+        "visitante": "9/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_2.5",
+      "prob": 0.213,
+      "cuota_justa": "+370",
+      "cuota_minima": "+394",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "4/10",
+        "visitante": "1/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_3.5",
+      "prob": 0.597,
+      "cuota_justa": "-148",
+      "cuota_minima": "-131",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_3.5",
+      "prob": 0.403,
+      "cuota_justa": "+148",
+      "cuota_minima": "+161",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "5/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_4.5",
+      "prob": 0.412,
+      "cuota_justa": "+143",
+      "cuota_minima": "+156",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "3/10",
+        "visitante": "6/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_4.5",
+      "prob": 0.588,
+      "cuota_justa": "-143",
+      "cuota_minima": "-127",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "7/10",
+        "visitante": "4/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_5.5",
+      "prob": 0.254,
+      "cuota_justa": "+293",
+      "cuota_minima": "+313",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_5.5",
+      "prob": 0.746,
+      "cuota_justa": "-293",
+      "cuota_minima": "-244",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "9/10",
+        "visitante": "5/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "mas_6.5",
+      "prob": 0.135,
+      "cuota_justa": "+639",
+      "cuota_minima": "+676",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "1/10",
+        "visitante": "3/10"
+      }
+    },
+    {
+      "mercado": "tarjetas",
+      "seleccion": "menos_6.5",
+      "prob": 0.865,
+      "cuota_justa": "-639",
+      "cuota_minima": "-466",
+      "confianza": "alta",
+      "ultimos10": {
+        "local": "9/10",
+        "visitante": "7/10"
+      }
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "1",
+      "prob": 0.328,
+      "cuota_justa": "+205",
+      "cuota_minima": "+221",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "X",
+      "prob": 0.228,
+      "cuota_justa": "+338",
+      "cuota_minima": "+361",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tarjetas_1x2",
+      "seleccion": "2",
+      "prob": 0.444,
+      "cuota_justa": "+125",
+      "cuota_minima": "+137",
+      "confianza": "alta"
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Nico Paz:mas_0.5",
+      "prob": 0.692,
+      "cuota_justa": "-225",
+      "cuota_minima": "-169",
+      "confianza": "baja",
+      "jugador": "Nico Paz",
+      "jugador_id": "337970",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 1.331
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Nico Paz:mas_1.5",
+      "prob": 0.353,
+      "cuota_justa": "+184",
+      "cuota_minima": "+212",
+      "confianza": "baja",
+      "jugador": "Nico Paz",
+      "jugador_id": "337970",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 1.331
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Nico Paz:mas_2.5",
+      "prob": 0.136,
+      "cuota_justa": "+633",
+      "cuota_minima": "+706",
+      "confianza": "baja",
+      "jugador": "Nico Paz",
+      "jugador_id": "337970",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 1.331
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Tasos Douvikas:mas_0.5",
+      "prob": 0.633,
+      "cuota_justa": "-172",
+      "cuota_minima": "-135",
+      "confianza": "baja",
+      "jugador": "Tasos Douvikas",
+      "jugador_id": "262071",
+      "equipo": "Como",
+      "posicion": "F",
+      "tiros_esperados": 1.108
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Tasos Douvikas:mas_1.5",
+      "prob": 0.28,
+      "cuota_justa": "+257",
+      "cuota_minima": "+293",
+      "confianza": "baja",
+      "jugador": "Tasos Douvikas",
+      "jugador_id": "262071",
+      "equipo": "Como",
+      "posicion": "F",
+      "tiros_esperados": 1.108
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Tasos Douvikas:mas_2.5",
+      "prob": 0.093,
+      "cuota_justa": "+980",
+      "cuota_minima": "+1089",
+      "confianza": "baja",
+      "jugador": "Tasos Douvikas",
+      "jugador_id": "262071",
+      "equipo": "Como",
+      "posicion": "F",
+      "tiros_esperados": 1.108
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Jayden Addai:mas_0.5",
+      "prob": 0.449,
+      "cuota_justa": "+123",
+      "cuota_minima": "+146",
+      "confianza": "baja",
+      "jugador": "Jayden Addai",
+      "jugador_id": "337858",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.626
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Jayden Addai:mas_1.5",
+      "prob": 0.124,
+      "cuota_justa": "+704",
+      "cuota_minima": "+785",
+      "confianza": "baja",
+      "jugador": "Jayden Addai",
+      "jugador_id": "337858",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.626
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Martin Baturina:mas_0.5",
+      "prob": 0.388,
+      "cuota_justa": "+158",
+      "cuota_minima": "+184",
+      "confianza": "baja",
+      "jugador": "Martin Baturina",
+      "jugador_id": "311475",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.507
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Martin Baturina:mas_1.5",
+      "prob": 0.09,
+      "cuota_justa": "+1011",
+      "cuota_minima": "+1122",
+      "confianza": "baja",
+      "jugador": "Martin Baturina",
+      "jugador_id": "311475",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.507
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Lucas Da Cunha:mas_0.5",
+      "prob": 0.361,
+      "cuota_justa": "+177",
+      "cuota_minima": "+205",
+      "confianza": "baja",
+      "jugador": "Lucas Da Cunha",
+      "jugador_id": "291285",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.459
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Lucas Da Cunha:mas_1.5",
+      "prob": 0.077,
+      "cuota_justa": "+1197",
+      "cuota_minima": "+1327",
+      "confianza": "baja",
+      "jugador": "Lucas Da Cunha",
+      "jugador_id": "291285",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.459
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Samuele Ricci:mas_0.5",
+      "prob": 0.267,
+      "cuota_justa": "+275",
+      "cuota_minima": "+313",
+      "confianza": "baja",
+      "jugador": "Samuele Ricci",
+      "jugador_id": "276822",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.305
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Riccardo Orsolini:mas_0.5",
+      "prob": 0.42,
+      "cuota_justa": "+138",
+      "cuota_minima": "+162",
+      "confianza": "baja",
+      "jugador": "Riccardo Orsolini",
+      "jugador_id": "234426",
+      "equipo": "Bologna",
+      "posicion": "F",
+      "tiros_esperados": 0.568
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Riccardo Orsolini:mas_1.5",
+      "prob": 0.107,
+      "cuota_justa": "+832",
+      "cuota_minima": "+926",
+      "confianza": "baja",
+      "jugador": "Riccardo Orsolini",
+      "jugador_id": "234426",
+      "equipo": "Bologna",
+      "posicion": "F",
+      "tiros_esperados": 0.568
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Jens Odgaard:mas_0.5",
+      "prob": 0.358,
+      "cuota_justa": "+179",
+      "cuota_minima": "+208",
+      "confianza": "baja",
+      "jugador": "Jens Odgaard",
+      "jugador_id": "238407",
+      "equipo": "Bologna",
+      "posicion": "F",
+      "tiros_esperados": 0.453
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Jens Odgaard:mas_1.5",
+      "prob": 0.076,
+      "cuota_justa": "+1220",
+      "cuota_minima": "+1353",
+      "confianza": "baja",
+      "jugador": "Jens Odgaard",
+      "jugador_id": "238407",
+      "equipo": "Bologna",
+      "posicion": "F",
+      "tiros_esperados": 0.453
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Tommaso Pobega:mas_0.5",
+      "prob": 0.302,
+      "cuota_justa": "+231",
+      "cuota_minima": "+265",
+      "confianza": "baja",
+      "jugador": "Tommaso Pobega",
+      "jugador_id": "276654",
+      "equipo": "Bologna",
+      "posicion": "M",
+      "tiros_esperados": 0.36
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Tommaso Pobega:mas_1.5",
+      "prob": 0.053,
+      "cuota_justa": "+1785",
+      "cuota_minima": "+1973",
+      "confianza": "baja",
+      "jugador": "Tommaso Pobega",
+      "jugador_id": "276654",
+      "equipo": "Bologna",
+      "posicion": "M",
+      "tiros_esperados": 0.36
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Nicolò Cambiaghi:mas_0.5",
+      "prob": 0.225,
+      "cuota_justa": "+345",
+      "cuota_minima": "+390",
+      "confianza": "baja",
+      "jugador": "Nicolò Cambiaghi",
+      "jugador_id": "287790",
+      "equipo": "Bologna",
+      "posicion": "F",
+      "tiros_esperados": 0.244
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Lewis Ferguson:mas_0.5",
+      "prob": 0.149,
+      "cuota_justa": "+573",
+      "cuota_minima": "+640",
+      "confianza": "baja",
+      "jugador": "Lewis Ferguson",
+      "jugador_id": "202429",
+      "equipo": "Bologna",
+      "posicion": "M",
+      "tiros_esperados": 0.141
+    },
+    {
+      "mercado": "tiros_jugador",
+      "seleccion": "Juan Miranda:mas_0.5",
+      "prob": 0.146,
+      "cuota_justa": "+585",
+      "cuota_minima": "+654",
+      "confianza": "baja",
+      "jugador": "Juan Miranda",
+      "jugador_id": "261616",
+      "equipo": "Bologna",
+      "posicion": "M",
+      "tiros_esperados": 0.138
+    }
+  ],
+  "estado": "pendiente",
+  "respaldo": {
+    "forma_local": {
+      "racha": "GPGGP",
+      "puntos": 9,
+      "de": 15,
+      "goles_favor": 6,
+      "goles_contra": 4,
+      "partidos": 5
+    },
+    "forma_visitante": {
+      "racha": "GGEEG",
+      "puntos": 11,
+      "de": 15,
+      "goles_favor": 6,
+      "goles_contra": 3,
+      "partidos": 5
+    },
+    "historial_directo": [
+      {
+        "fecha": "2024-09-14",
+        "local": "Como",
+        "visitante": "Bologna",
+        "marcador": "2-2"
+      },
+      {
+        "fecha": "2025-02-01",
+        "local": "Bologna",
+        "visitante": "Como",
+        "marcador": "2-0"
+      },
+      {
+        "fecha": "2025-08-30",
+        "local": "Bologna",
+        "visitante": "Como",
+        "marcador": "1-0"
+      },
+      {
+        "fecha": "2026-01-10",
+        "local": "Como",
+        "visitante": "Bologna",
+        "marcador": "1-1"
+      }
+    ]
+  },
+  "tiros_jugador": [
+    {
+      "jugador": "Nico Paz",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 1.331,
+      "tasa90": 1.418,
+      "minutos_esperados": 85.0,
+      "minutos_historial": 3753
+    },
+    {
+      "jugador": "Tasos Douvikas",
+      "equipo": "Como",
+      "posicion": "F",
+      "tiros_esperados": 1.108,
+      "tasa90": 1.257,
+      "minutos_esperados": 79.8,
+      "minutos_historial": 3272
+    },
+    {
+      "jugador": "Jayden Addai",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.626,
+      "tasa90": 0.75,
+      "minutos_esperados": 75.6,
+      "minutos_historial": 775
+    },
+    {
+      "jugador": "Martin Baturina",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.507,
+      "tasa90": 0.638,
+      "minutos_esperados": 71.9,
+      "minutos_historial": 2259
+    },
+    {
+      "jugador": "Lucas Da Cunha",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.459,
+      "tasa90": 0.514,
+      "minutos_esperados": 80.8,
+      "minutos_historial": 3612
+    },
+    {
+      "jugador": "Samuele Ricci",
+      "equipo": "Como",
+      "posicion": "M",
+      "tiros_esperados": 0.305,
+      "tasa90": 0.422,
+      "minutos_esperados": 65.5,
+      "minutos_historial": 447
+    },
+    {
+      "jugador": "Riccardo Orsolini",
+      "equipo": "Bologna",
+      "posicion": "F",
+      "tiros_esperados": 0.568,
+      "tasa90": 1.115,
+      "minutos_esperados": 71.6,
+      "minutos_historial": 2309
+    },
+    {
+      "jugador": "Jens Odgaard",
+      "equipo": "Bologna",
+      "posicion": "F",
+      "tiros_esperados": 0.453,
+      "tasa90": 0.871,
+      "minutos_esperados": 73.2,
+      "minutos_historial": 2050
+    },
+    {
+      "jugador": "Tommaso Pobega",
+      "equipo": "Bologna",
+      "posicion": "M",
+      "tiros_esperados": 0.36,
+      "tasa90": 0.668,
+      "minutos_esperados": 75.8,
+      "minutos_historial": 2323
+    },
+    {
+      "jugador": "Nicolò Cambiaghi",
+      "equipo": "Bologna",
+      "posicion": "F",
+      "tiros_esperados": 0.244,
+      "tasa90": 0.456,
+      "minutos_esperados": 75.2,
+      "minutos_historial": 2349
+    },
+    {
+      "jugador": "Lewis Ferguson",
+      "equipo": "Bologna",
+      "posicion": "M",
+      "tiros_esperados": 0.141,
+      "tasa90": 0.234,
+      "minutos_esperados": 85.0,
+      "minutos_historial": 2856
+    },
+    {
+      "jugador": "Juan Miranda",
+      "equipo": "Bologna",
+      "posicion": "M",
+      "tiros_esperados": 0.138,
+      "tasa90": 0.228,
+      "minutos_esperados": 85.0,
+      "minutos_historial": 3333
+    }
+  ],
+  "id": "P-20261212-663b58",
+  "creado": "2026-12-12T11:59:34.512264-07:00"
+}
