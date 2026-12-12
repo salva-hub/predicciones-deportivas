@@ -72,7 +72,8 @@
       "ultimos10": {
         "local": "5/10",
         "visitante": "5/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "ganador",
@@ -84,7 +85,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "1/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "ganador",
@@ -97,7 +99,8 @@
       "ultimos10": {
         "local": "2/10",
         "visitante": "4/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles",
@@ -109,7 +112,8 @@
       "ultimos10": {
         "local": "9/10",
         "visitante": "10/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles",
@@ -121,7 +125,8 @@
       "ultimos10": {
         "local": "1/10",
         "visitante": "0/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles",
@@ -133,7 +138,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "10/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles",
@@ -145,7 +151,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "0/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles",
@@ -157,7 +164,8 @@
       "ultimos10": {
         "local": "4/10",
         "visitante": "9/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles",
@@ -169,7 +177,8 @@
       "ultimos10": {
         "local": "6/10",
         "visitante": "1/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles",
@@ -181,7 +190,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "5/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles",
@@ -193,7 +203,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "5/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles",
@@ -205,7 +216,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "3/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles",
@@ -217,7 +229,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "7/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "ambos_anotan",
@@ -229,7 +242,8 @@
       "ultimos10": {
         "local": "6/10",
         "visitante": "7/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "ambos_anotan",
@@ -241,7 +255,8 @@
       "ultimos10": {
         "local": "4/10",
         "visitante": "3/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles_equipo",
@@ -253,7 +268,8 @@
       "ultimos10": {
         "local": "8/10",
         "visitante": "10/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles_equipo",
@@ -265,7 +281,8 @@
       "ultimos10": {
         "local": "2/10",
         "visitante": "0/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles_equipo",
@@ -277,7 +294,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "7/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles_equipo",
@@ -289,7 +307,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "3/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles_equipo",
@@ -301,7 +320,8 @@
       "ultimos10": {
         "local": "5/10",
         "visitante": "7/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles_equipo",
@@ -313,7 +333,8 @@
       "ultimos10": {
         "local": "5/10",
         "visitante": "3/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles_equipo",
@@ -325,7 +346,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "6/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles_equipo",
@@ -337,7 +359,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "4/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles_equipo",
@@ -349,7 +372,8 @@
       "ultimos10": {
         "local": "2/10",
         "visitante": "3/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles_equipo",
@@ -361,7 +385,8 @@
       "ultimos10": {
         "local": "8/10",
         "visitante": "7/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "goles_equipo",
@@ -373,7 +398,8 @@
       "ultimos10": {
         "local": "2/10",
         "visitante": "2/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "goles_equipo",
@@ -385,7 +411,8 @@
       "ultimos10": {
         "local": "8/10",
         "visitante": "8/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "primer_tiempo",
@@ -393,7 +420,8 @@
       "prob": 0.531,
       "cuota_justa": "-113",
       "cuota_minima": "-106",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "perdida"
     },
     {
       "mercado": "primer_tiempo",
@@ -401,7 +429,8 @@
       "prob": 0.301,
       "cuota_justa": "+233",
       "cuota_minima": "+243",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "perdida"
     },
     {
       "mercado": "primer_tiempo",
@@ -409,7 +438,8 @@
       "prob": 0.168,
       "cuota_justa": "+494",
       "cuota_minima": "+513",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "ganada"
     },
     {
       "mercado": "primer_tiempo",
@@ -417,7 +447,8 @@
       "prob": 0.836,
       "cuota_justa": "-511",
       "cuota_minima": "-431",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "ganada"
     },
     {
       "mercado": "primer_tiempo",
@@ -425,7 +456,8 @@
       "prob": 0.164,
       "cuota_justa": "+511",
       "cuota_minima": "+530",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "perdida"
     },
     {
       "mercado": "primer_tiempo",
@@ -433,7 +465,8 @@
       "prob": 0.54,
       "cuota_justa": "-117",
       "cuota_minima": "-110",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "perdida"
     },
     {
       "mercado": "primer_tiempo",
@@ -441,7 +474,8 @@
       "prob": 0.46,
       "cuota_justa": "+117",
       "cuota_minima": "+124",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "ganada"
     },
     {
       "mercado": "handicap",
@@ -453,7 +487,8 @@
       "ultimos10": {
         "local": "2/10",
         "visitante": "4/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "handicap",
@@ -465,7 +500,8 @@
       "ultimos10": {
         "local": "1/10",
         "visitante": "1/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "handicap",
@@ -478,7 +514,8 @@
       "ultimos10": {
         "local": "2/7",
         "visitante": "4/9"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "handicap",
@@ -491,7 +528,8 @@
       "ultimos10": {
         "local": "1/9",
         "visitante": "1/7"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "handicap",
@@ -504,7 +542,8 @@
       "ultimos10": {
         "local": "5/7",
         "visitante": "5/9"
-      }
+      },
+      "estado": "devuelta"
     },
     {
       "mercado": "handicap",
@@ -517,7 +556,8 @@
       "ultimos10": {
         "local": "2/7",
         "visitante": "4/9"
-      }
+      },
+      "estado": "devuelta"
     },
     {
       "mercado": "handicap",
@@ -530,7 +570,8 @@
       "ultimos10": {
         "local": "8/9",
         "visitante": "6/7"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "handicap",
@@ -543,7 +584,8 @@
       "ultimos10": {
         "local": "5/7",
         "visitante": "5/9"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "handicap",
@@ -555,7 +597,8 @@
       "ultimos10": {
         "local": "9/10",
         "visitante": "9/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "handicap",
@@ -567,7 +610,8 @@
       "ultimos10": {
         "local": "8/10",
         "visitante": "6/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "corners",
@@ -579,7 +623,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "9/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "corners",
@@ -591,7 +636,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "1/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "corners",
@@ -603,7 +649,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "9/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "corners",
@@ -615,7 +662,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "1/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "corners",
@@ -627,7 +675,8 @@
       "ultimos10": {
         "local": "6/10",
         "visitante": "8/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "corners",
@@ -639,7 +688,8 @@
       "ultimos10": {
         "local": "4/10",
         "visitante": "2/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "corners",
@@ -651,7 +701,8 @@
       "ultimos10": {
         "local": "6/10",
         "visitante": "7/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "corners",
@@ -663,7 +714,8 @@
       "ultimos10": {
         "local": "4/10",
         "visitante": "3/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "corners",
@@ -675,7 +727,8 @@
       "ultimos10": {
         "local": "4/10",
         "visitante": "5/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "corners",
@@ -687,7 +740,8 @@
       "ultimos10": {
         "local": "6/10",
         "visitante": "5/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "tarjetas",
@@ -699,7 +753,8 @@
       "ultimos10": {
         "local": "8/10",
         "visitante": "8/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "tarjetas",
@@ -711,7 +766,8 @@
       "ultimos10": {
         "local": "2/10",
         "visitante": "2/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "tarjetas",
@@ -723,7 +779,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "8/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "tarjetas",
@@ -735,7 +792,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "2/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "tarjetas",
@@ -747,7 +805,8 @@
       "ultimos10": {
         "local": "5/10",
         "visitante": "6/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "tarjetas",
@@ -759,7 +818,8 @@
       "ultimos10": {
         "local": "5/10",
         "visitante": "4/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "tarjetas",
@@ -771,7 +831,8 @@
       "ultimos10": {
         "local": "5/10",
         "visitante": "4/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "tarjetas",
@@ -783,7 +844,8 @@
       "ultimos10": {
         "local": "5/10",
         "visitante": "6/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "tarjetas",
@@ -795,7 +857,8 @@
       "ultimos10": {
         "local": "3/10",
         "visitante": "3/10"
-      }
+      },
+      "estado": "perdida"
     },
     {
       "mercado": "tarjetas",
@@ -807,7 +870,8 @@
       "ultimos10": {
         "local": "7/10",
         "visitante": "7/10"
-      }
+      },
+      "estado": "ganada"
     },
     {
       "mercado": "tarjetas_1x2",
@@ -815,7 +879,8 @@
       "prob": 0.33,
       "cuota_justa": "+203",
       "cuota_minima": "+219",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "perdida"
     },
     {
       "mercado": "tarjetas_1x2",
@@ -823,7 +888,8 @@
       "prob": 0.231,
       "cuota_justa": "+333",
       "cuota_minima": "+355",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "perdida"
     },
     {
       "mercado": "tarjetas_1x2",
@@ -831,7 +897,8 @@
       "prob": 0.439,
       "cuota_justa": "+128",
       "cuota_minima": "+140",
-      "confianza": "alta"
+      "confianza": "alta",
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -844,7 +911,8 @@
       "jugador_id": "336809",
       "equipo": "Real Betis",
       "posicion": "F",
-      "tiros_esperados": 1.331
+      "tiros_esperados": 1.331,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -857,7 +925,8 @@
       "jugador_id": "336809",
       "equipo": "Real Betis",
       "posicion": "F",
-      "tiros_esperados": 1.331
+      "tiros_esperados": 1.331,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -870,7 +939,8 @@
       "jugador_id": "336809",
       "equipo": "Real Betis",
       "posicion": "F",
-      "tiros_esperados": 1.331
+      "tiros_esperados": 1.331,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -883,7 +953,8 @@
       "jugador_id": "143564",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 1.273
+      "tiros_esperados": 1.273,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -896,7 +967,8 @@
       "jugador_id": "143564",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 1.273
+      "tiros_esperados": 1.273,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -909,7 +981,8 @@
       "jugador_id": "143564",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 1.273
+      "tiros_esperados": 1.273,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -922,7 +995,8 @@
       "jugador_id": "300912",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 1.266
+      "tiros_esperados": 1.266,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -935,7 +1009,8 @@
       "jugador_id": "300912",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 1.266
+      "tiros_esperados": 1.266,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -948,7 +1023,8 @@
       "jugador_id": "300912",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 1.266
+      "tiros_esperados": 1.266,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -961,7 +1037,8 @@
       "jugador_id": "70224",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 0.869
+      "tiros_esperados": 0.869,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -974,7 +1051,8 @@
       "jugador_id": "70224",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 0.869
+      "tiros_esperados": 0.869,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -987,7 +1065,8 @@
       "jugador_id": "70224",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 0.869
+      "tiros_esperados": 0.869,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1000,7 +1079,8 @@
       "jugador_id": "322908",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 0.662
+      "tiros_esperados": 0.662,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1013,7 +1093,8 @@
       "jugador_id": "322908",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 0.662
+      "tiros_esperados": 0.662,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1026,7 +1107,8 @@
       "jugador_id": "242008",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 0.351
+      "tiros_esperados": 0.351,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1039,7 +1121,8 @@
       "jugador_id": "242008",
       "equipo": "Real Betis",
       "posicion": "M",
-      "tiros_esperados": 0.351
+      "tiros_esperados": 0.351,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1052,7 +1135,8 @@
       "jugador_id": "390389",
       "equipo": "Racing Santander",
       "posicion": "F",
-      "tiros_esperados": 1.523
+      "tiros_esperados": 1.523,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -1065,7 +1149,8 @@
       "jugador_id": "390389",
       "equipo": "Racing Santander",
       "posicion": "F",
-      "tiros_esperados": 1.523
+      "tiros_esperados": 1.523,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -1078,7 +1163,8 @@
       "jugador_id": "390389",
       "equipo": "Racing Santander",
       "posicion": "F",
-      "tiros_esperados": 1.523
+      "tiros_esperados": 1.523,
+      "estado": "ganada"
     },
     {
       "mercado": "tiros_jugador",
@@ -1091,7 +1177,8 @@
       "jugador_id": "417258",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.693
+      "tiros_esperados": 0.693,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1104,7 +1191,8 @@
       "jugador_id": "417258",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.693
+      "tiros_esperados": 0.693,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1117,7 +1205,8 @@
       "jugador_id": "125383",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.66
+      "tiros_esperados": 0.66,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1130,7 +1219,8 @@
       "jugador_id": "125383",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.66
+      "tiros_esperados": 0.66,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1143,7 +1233,8 @@
       "jugador_id": "286604",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.412
+      "tiros_esperados": 0.412,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1156,7 +1247,8 @@
       "jugador_id": "286604",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.412
+      "tiros_esperados": 0.412,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1169,7 +1261,8 @@
       "jugador_id": "284699",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.382
+      "tiros_esperados": 0.382,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1182,7 +1275,8 @@
       "jugador_id": "284699",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.382
+      "tiros_esperados": 0.382,
+      "estado": "perdida"
     },
     {
       "mercado": "tiros_jugador",
@@ -1195,10 +1289,11 @@
       "jugador_id": "107960",
       "equipo": "Racing Santander",
       "posicion": "M",
-      "tiros_esperados": 0.165
+      "tiros_esperados": 0.165,
+      "estado": "perdida"
     }
   ],
-  "estado": "pendiente",
+  "estado": "calificado",
   "respaldo": {
     "forma_local": {
       "racha": "GGEPG",
@@ -1329,5 +1424,277 @@
     }
   ],
   "id": "P-20261212-b09d44",
-  "creado": "2026-12-12T12:04:03.480023-07:00"
+  "creado": "2026-12-12T12:04:03.480023-07:00",
+  "resultado": {
+    "goles_local": 1,
+    "goles_visitante": 1,
+    "goles_local_pt": 0,
+    "goles_visitante_pt": 1,
+    "corners_local": 7.0,
+    "corners_visitante": 2.0,
+    "tarjetas_local": 0.0,
+    "tarjetas_visitante": 1.0,
+    "amarillas_local": 0.0,
+    "amarillas_visitante": 1.0,
+    "rojas_local": 0.0,
+    "rojas_visitante": 0.0,
+    "segundas_amarillas_local": 0,
+    "segundas_amarillas_visitante": 0,
+    "ventaja_max_local": 0,
+    "ventaja_max_visitante": 1,
+    "tiros_jugadores": {
+      "283892": {
+        "nombre": "Álvaro Valles",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "181530": {
+        "nombre": "Diego Llorente",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "145078": {
+        "nombre": "Marc Bartra",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "213050": {
+        "nombre": "Fran García",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "395941": {
+        "nombre": "Ángel Ortiz",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "143564": {
+        "nombre": "Isco",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 2.0
+      },
+      "242008": {
+        "nombre": "Marc Roca",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "322908": {
+        "nombre": "Nelson Deossa",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "336809": {
+        "nombre": "Cucho Hernández",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 2.0
+      },
+      "300912": {
+        "nombre": "Abde Ezzalzouli",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 2.0
+      },
+      "70224": {
+        "nombre": "Rodrigo Riquelme",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "279790": {
+        "nombre": "Troy Parrott",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "292222": {
+        "nombre": "Iker Losada",
+        "equipo": "Real Betis",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "178978": {
+        "nombre": "Héctor Bellerín",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "411284": {
+        "nombre": "José Morante",
+        "equipo": "Real Betis",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "283827": {
+        "nombre": "Álvaro Fidalgo",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "268601": {
+        "nombre": "Aitor Ruibal",
+        "equipo": "Real Betis",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "390091": {
+        "nombre": "Manu González",
+        "equipo": "Real Betis",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "359912": {
+        "nombre": "Facundo Bernal",
+        "equipo": "Real Betis",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "279660": {
+        "nombre": "Diego Conde",
+        "equipo": "Real Betis",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "269655": {
+        "nombre": "Junior Firpo",
+        "equipo": "Real Betis",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "323970": {
+        "nombre": "Julen Agirrezabala",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "367499": {
+        "nombre": "Facundo González",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "361455": {
+        "nombre": "Pedro Felipe ",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "242007": {
+        "nombre": "Aarón Martín",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "178237": {
+        "nombre": "Jorge Salinas",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "125383": {
+        "nombre": "Sergio Canales",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "286604": {
+        "nombre": "André Almeida",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "107960": {
+        "nombre": "Matteo Prati",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "390389": {
+        "nombre": "Yassir Zabiri",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 4.0
+      },
+      "284699": {
+        "nombre": "Iñigo Vicente",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "417258": {
+        "nombre": "Iker Luque",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "289439": {
+        "nombre": "Giorgi Guliashvili",
+        "equipo": "Racing Santander",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "279699": {
+        "nombre": "Íñigo Sainz",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "400222": {
+        "nombre": "Simon Eriksson",
+        "equipo": "Racing Santander",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "333927": {
+        "nombre": "Jeanuël Belocian",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "222365": {
+        "nombre": "Asier Villalibre",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "3100788": {
+        "nombre": "Hugo Pérez Sañudo",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      },
+      "334268": {
+        "nombre": "Juan Carlos Arana",
+        "equipo": "Racing Santander",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "259839": {
+        "nombre": "Manu",
+        "equipo": "Racing Santander",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "3128976": {
+        "nombre": "Jorge Castellanos Del Olmo",
+        "equipo": "Racing Santander",
+        "participo": false,
+        "tiros_puerta": 0.0
+      },
+      "330545": {
+        "nombre": "Iván Martín",
+        "equipo": "Racing Santander",
+        "participo": true,
+        "tiros_puerta": 0.0
+      }
+    }
+  }
 }
